@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<!-- index_v1.1.html · 按 Volvo Web Design System 多端规范改造的副本（rem 字号 / sm-md-lg-xl 断点 / 流式页边距 / 44px 触控） -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ExGiller</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjQ0IiBmaWxsPSIjMjAyQTQ0Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIgMTIpIHNjYWxlKC44OCkiIGZpbGw9IiNGRkZGRkYiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEwMCAwQTEwMCAxMDAgMCAxIDAgMTAwIDIwMEExMDAgMTAwIDAgMSAwIDEwMCAwWk05OS40OCAxODMuMzRDMTAwLjkxIDE4Mi4zMiAxMDEuNCAxODAuODUgMTAyLjMyIDE3OS4zOUMxMDMuODggMTc2LjkgMTA1LjggMTc0LjMyIDEwOC44NCAxNzMuNjNDMTEzLjUyIDE3Mi41NyAxMTguMzggMTczLjMyIDEyMy4xMiAxNzMuNjVDMTMxLjQyIDE3NC4yMiAxMzkuODkgMTc1LjA3IDE0OC4xNyAxNzMuODNDMTUyLjcgMTczLjE2IDE2MC4zMSAxNzAuNTggMTU5LjQxIDE2NC42OEMxNTguODYgMTYxLjEgMTUzLjMxIDE2MC4yNSAxNTAuNDQgMTYwLjYzQzE0NC4yNyAxNjEuNDUgMTM4LjQ1IDE2My43OCAxMzIuNjUgMTY1LjkyQzEyOS45NSAxNjYuOTIgMTI3LjMgMTY3LjkgMTI0LjQ3IDE2OC40M0MxMjIuNTYgMTY4Ljc5IDEyMC42OCAxNjkuMDIgMTE4LjgyIDE2OC4zQzExNS45MyAxNjcuMTggMTE0LjkzIDE2My40OCAxMTUuNTggMTYwLjcxQzExNS43NiAxNTkuOTIgMTE2LjE5IDE1OS4xNCAxMTYuNTMgMTU4LjRDMTE3LjMyIDE1Ni42OCAxMTkuMDIgMTU1LjAxIDEyMC40MyAxNTMuNzlDMTI0LjAxIDE1MC43IDEyOC4yMiAxNDguMDYgMTMyLjkzIDE0Ny4xN0MxMzkuMjUgMTQ1Ljk2IDE0NS44NiAxNDYuNTUgMTUyLjI2IDE0Ni41NkMxNTkuMDUgMTQ2LjU4IDE2NS45MyAxNDUuOTcgMTcyLjQyIDE0My45NEMxNzMuNjcgMTQzLjU1IDE3NC44NiAxNDIuOTcgMTc2LjA2IDE0Mi40NEMxODAuOTcgMTQwLjI5IDE4Ni4xMiAxMzYuNzcgMTg2LjczIDEzMC45OUMxODYuODggMTI5LjUxIDE4Ni43IDEyNy43OSAxODYgMTI2LjQ1QzE4NC40OCAxMjMuNTUgMTgwLjc5IDEyMi45MiAxNzcuODMgMTIzLjY0QzE3Ny4wNCAxMjMuODMgMTc2LjI1IDEyNC4yIDE3NS40OCAxMjQuNDhDMTcyLjM3IDEyNS41OSAxNjkuNjYgMTI3Ljg4IDE2Ny4wNiAxMjkuODNDMTYyLjU4IDEzMy4xNyAxNTguMyAxMzYuODYgMTUzLjMgMTM5LjQ0QzE0OS40IDE0MS40NiAxNDIuNSAxNDMuMTUgMTQwLjcyIDEzNy41MkMxNDAuMjMgMTM1Ljk4IDE0MC42NiAxMzQuNDMgMTQxLjEgMTMyLjk2QzE0Mi4yNCAxMjkuMTQgMTQ0LjczIDEyNS42NCAxNDcuNjEgMTIyLjg4QzE1MS40OCAxMTkuMTcgMTU1LjYxIDExNS43NSAxNjAuMTUgMTEyLjg3QzE2Ny4yIDEwOC40IDE3NC40MiAxMDQuMjcgMTgwLjU3IDk4LjUyQzE4My42NSA5NS42NSAxODYuODYgOTIuNDQgMTg4LjM5IDg4LjQ1QzE4OS4zMyA4Ni4wMyAxODkuNTggODMuNTMgMTg3Ljk2IDgxLjMxQzE4Ny4zMSA4MC40MiAxODYuNTQgNzkuNzQgMTg1LjY3IDc5LjA4QzE4MS44NiA3Ni4xNiAxNzcuNDUgNzguMjIgMTc0LjY0IDgxLjM5QzE3MS41MiA4NC45IDE2OS40MSA4OS4wMyAxNjcuNDUgOTMuMjVDMTY2LjA1IDk2LjI2IDE2NSA5OS40OSAxNjMuMjMgMTAyLjMxQzE2MS40NyAxMDUuMSAxNTkuMzggMTA4LjExIDE1NS43NyAxMDguMjhDMTU1LjA2IDEwOC4zMSAxNTQuMzEgMTA4LjI4IDE1My42OCAxMDcuOTNDMTUxLjggMTA2Ljg5IDE1MS4yOCAxMDQuNzIgMTUxLjEzIDEwMi43MkMxNTAuODQgOTguNyAxNTEuNjMgOTQuODkgMTUyLjk1IDkxLjEzQzE1Ni4wOCA4Mi4yMiAxNjMuMzUgNzQuNiAxNjkuNSA2Ny42MkMxNzIuMDMgNjQuNzUgMTc0Ljg5IDYxLjY0IDE3Ni4yMiA1OEMxNzYuNDYgNTcuMzIgMTc2LjU0IDU2LjYgMTc2Ljc0IDU1LjkxQzE3Ny4wOSA1NC42MiAxNzcuMyA1My4zNyAxNzcuMTIgNTIuMDNDMTc2LjM5IDQ2LjU2IDE3MS44NSA0Mi4xNSAxNjYuMzggNDUuMzFDMTY1LjQ1IDQ1Ljg1IDE2NC43MiA0Ni42NiAxNjQuMDcgNDcuNUMxNjAuOTUgNTEuNDUgMTYwLjUxIDU3LjYxIDE1OS41NyA2Mi40MkMxNTkuMjEgNjQuMjUgMTU4Ljk1IDY2LjI0IDE1OC4xNSA2Ny45NUMxNTYuMzMgNzEuODcgMTUzLjE4IDc0LjE0IDE0OS4xNCA3MS4zM0MxNDUuMzQgNjguNjkgMTQ0LjExIDYzLjIgMTQzLjk0IDU4Ljg3QzE0My44MiA1NS42MSAxNDMuNTggNTIuMDUgMTQ0LjI4IDQ4Ljg1QzE0NS42MiA0Mi43OCAxNDguMDggMzcuMDMgMTQ4LjkgMzAuODRDMTQ5LjU2IDI1LjkzIDE0Ny44NyAyMC42MSAxNDIuMTggMjAuMjZDMTQxLjM2IDIwLjIxIDE0MC40OSAyMC4yOSAxMzkuNjkgMjAuNUMxMzUuNTcgMjEuNiAxMzMuNjcgMjYuMjIgMTMzLjQzIDMwLjA3QzEzMyAzNy4wNyAxMzQuMTkgNDMuODMgMTM1LjM4IDUwLjdDMTM1LjU0IDUxLjY1IDEzNS44NyA1Mi41NSAxMzYuMDMgNTMuNDlDMTM2LjYzIDU2LjkxIDEzNy43IDYwLjIxIDEzOC41NiA2My41NUMxNDIuMDIgNzYuOTkgMTQ3LjQ3IDkyLjcxIDE0NS42NiAxMDYuNzNDMTQ1LjU3IDEwNy40MyAxNDUuMyAxMDguMTIgMTQ1LjE1IDEwOC44MUMxNDQuMTkgMTEzLjM4IDE0Mi43NCAxMTcuNzYgMTQwLjcgMTIxLjk4QzEzOC4zNiAxMjYuODQgMTM1LjE1IDEzMi45NyAxMzAuNTEgMTM2LjAyQzEyOS44IDEzNi40OCAxMjkuMTMgMTM2LjkzIDEyOC4yOSAxMzcuMTFDMTI1LjEyIDEzNy44IDEyMi44NyAxMzUuMjUgMTIyLjczIDEzMi4yMkMxMjIuNjcgMTMwLjkzIDEyMy4xMiAxMjkuNTkgMTIzLjQgMTI4LjM1QzEyMy45MyAxMjUuOTcgMTI1LjE2IDEyMy41NyAxMjYuMiAxMjEuMzhDMTI4LjY0IDExNi4yMyAxMzEuMzYgMTEwLjU5IDEzMS41MyAxMDQuNzhDMTMxLjY1IDEwMC40NyAxMjkuNDEgOTUuNzEgMTI0LjQ5IDk1Ljg5QzEyMy40NiA5NS45MiAxMjIuNjkgOTYuMjIgMTIxLjc2IDk2LjYxQzExNS44NSA5OS4xMSAxMTYuMzQgMTA3LjY4IDExNi40NCAxMTIuOTVDMTE2LjQ3IDExNC4zOSAxMTYuNTIgMTE1LjgyIDExNi42NiAxMTcuMjVDMTE3LjM4IDEyNC43NiAxMTguMzUgMTMxLjQ5IDExNy40IDEzOS4wNEMxMTcuMjUgMTQwLjIxIDExNy4yMyAxNDEuNDQgMTE2Ljk1IDE0Mi41OUMxMTUuMjcgMTQ5LjUgMTEyLjk4IDE1NC4xNCAxMDkuMzkgMTYwLjI0QzEwNi42NCAxNjQuOTEgMTAyLjk0IDE2OS44OCA5Ny42NyAxNzEuODRDOTYuODggMTcyLjEzIDk2LjA0IDE3Mi4yMiA5NS4yMSAxNzIuMjNDODguMjcgMTcyLjI4IDg4LjI5IDE2My4zOSA4OS41MyAxNTguNjFDOTEuMDYgMTUyLjc3IDk0LjgxIDE0Ny45MyA5OC4xMiAxNDMuMDJDMTAxLjA4IDEzOC42NCAxMDMuNTYgMTM0LjEyIDEwNS43NiAxMjkuMzNDMTA3LjMxIDEyNS45NiAxMDguNzIgMTE5LjIgMTA1LjAzIDExNi42OEMxMDAuNyAxMTMuNzIgOTUuOTUgMTE4LjUzIDk0LjE3IDEyMi4zMUM5Mi41NCAxMjUuNzYgOTEuNzIgMTI5LjU3IDkwLjg5IDEzMy4yNkM4OS45NyAxMzcuMzMgODkuMDcgMTQxLjQzIDg4IDE0NS40N0M4Ny40OSAxNDcuNDEgODYuNzIgMTUxLjM5IDg1LjM2IDE1Mi44M0M4NC45IDE1My4zMSA4NC40MSAxNTMuNCA4My44MiAxNTMuNkM4MS42NSAxNTIuNzUgODAuNDkgMTUwLjc0IDc5LjM5IDE0OC43NUM3Ni45NyAxNDQuMzUgNzUuNDUgMTM5LjQ5IDc1LjEgMTM0LjQ4Qzc0LjgyIDEzMC40OSA3NC45NiAxMjYuMjQgNzYuMzQgMTIyLjQzQzc5LjUxIDExMy43IDg1Ljc3IDEwOC43MSA5My4xNiAxMDMuNThDMTAxIDk4LjE1IDEwOS4yMSA5My4yOCAxMTYuODEgODcuNTFDMTIxLjM2IDg0LjA3IDEyOS42IDc3LjMgMTI2IDcwLjgxQzEyMi42MSA2NC43IDExNi4yMiA2Ni4wNCAxMTEuNzEgNjkuOTRDMTA3LjM1IDczLjY5IDEwNC43NyA3OSAxMDEuNzEgODMuNzlDOTguNSA4OC44MiA5NS4wNiA5My42NSA5MC45OCA5OC4wMkM4OC42OSAxMDAuNDcgODUuNzUgMTAyLjc5IDgyLjU0IDEwMy44NUM4MC42NiAxMDQuNDcgNzguNzEgMTA0LjQgNzcuMyAxMDIuODNDNzUuNzQgMTAxLjExIDc1LjY4IDk4LjU4IDc1Ljc0IDk2LjM4Qzc1Ljg4IDkxLjc3IDc4LjA1IDg0Ljc4IDgwLjE0IDgwLjY2QzgyLjEzIDc2LjcyIDg0LjEzIDcyLjgzIDg3LjAzIDY5LjQ0QzkzLjA5IDYyLjM3IDEwMC45MyA1Ny4xIDEwOC42NyA1Mi4wNEMxMTMuNjkgNDguNzcgMTE4LjgxIDQ1LjgzIDEyMy4wMiA0MS40OEMxMjUuMTggMzkuMjUgMTI3LjI0IDM2LjI5IDEyNy41MyAzMy4xMkMxMjcuNjIgMzIuMTggMTI3LjUzIDMxLjIgMTI3LjIgMzAuM0MxMjUuMTMgMjQuNzUgMTE5LjYxIDI1LjY0IDExNS43NiAyOC44QzEwOC4yOCAzNC45NCAxMDUuNjkgNDQuODkgOTkuNSA1Mi4xMUM5Ny43MSA1NC4yIDkzLjI4IDU4LjQ5IDkwLjI1IDU2Ljk3Qzg5LjI0IDU2LjQ3IDg4Ljc1IDU1LjQ3IDg4LjMxIDU0LjVDODYuODkgNTEuMzMgODguMDYgNDcuNDYgODkuMjMgNDQuNEM5MS4zOSAzOC43MyA5NC41MyAzMy40OSA5Ni44NiAyNy44OEM5Ny45IDI1LjM5IDk4Ljk4IDIyLjc0IDk5LjI3IDIwLjA0Qzk5LjcxIDE2LjAzIDk5LjE3IDExLjA2IDk0Ljk1IDkuMjNDOTQuMDUgOC44NCA5My4xNSA4LjY1IDkyLjE3IDguNjRDODcuODYgOC42IDg0Ljc5IDEyLjE4IDgzLjMgMTUuODZDODIuNTggMTcuNjQgODIuMzUgMTkuNTUgODIuMDIgMjEuNDJDODAuMiAzMS43MSA4Mi40NCA0Mi43NyA4MS40MiA1My4yOUM4MC45MyA1OC4zMiA3Ny43MiA2My45NCA3Mi4zOSA2NC45MkM2Ny43IDY1Ljc5IDYzLjk4IDYwLjc0IDYzLjE4IDU2LjY3QzYzLjAyIDU1Ljg1IDYyLjcxIDU1LjA3IDYyLjU3IDU0LjI0QzYxLjg0IDQ5Ljc4IDYyLjIyIDQ1LjEyIDYyLjUgNDAuNjRDNjIuNzQgMzYuOSA2My4xMSAzMy42OCA2Mi41OSAyOS45MkM2Mi41IDI5LjIyIDYyLjQ4IDI4LjQ5IDYyLjI1IDI3LjgxQzYxLjQyIDI1LjM2IDYwLjAzIDIyLjk1IDU3Ljg2IDIxLjQ2QzUzLjY0IDE4LjU3IDQ4Ljg5IDIxLjU4IDQ3LjQyIDI1LjlDNDUuNTcgMzEuMjkgNDcuNzQgMzguNjEgNDkuNiA0My43NUM1Mi4yMyA1MC45OSA1NS45IDU3Ljk2IDU5LjU2IDY0LjcyQzYyLjQ1IDcwLjA1IDY0LjgyIDc1LjY0IDY3LjI4IDgxLjE5QzY5LjA5IDg1LjI3IDcwLjQ2IDkwLjY0IDcwLjAzIDk1LjEyQzY5Ljg2IDk2LjkxIDY5LjE0IDk5LjUyIDY3LjE1IDEwMC4xQzY1LjI2IDEwMC42NSA2My4zNCA5OS42NSA2MS45MSA5OC40N0M1OS4yMyA5Ni4yNCA1Ny4xNCA5My41MSA1NS4zMSA5MC41NEM1MC41NCA4Mi44MiA0Ny4zMyA3NC4yNyA0Mi45OCA2Ni4zMkM0MS4yNiA2My4xOCAzOS42IDYwLjAyIDM3LjM5IDU3LjE4QzM0LjEgNTIuOTMgMjguNzUgNDguMjcgMjMuMTkgNTEuOTRDMTkuMjggNTQuNTIgMTguODYgNTkuODYgMjAuNTYgNjMuODZDMjAuOTIgNjQuNzMgMjEuNSA2NS41MiAyMiA2Ni4zMUMyMy43NiA2OS4xIDI2LjY1IDcxLjE4IDI5LjEyIDczLjI4QzM0Ljg0IDc4LjE0IDQxLjE3IDgyLjI2IDQ2LjcgODcuMzRDNDkuNTMgODkuOTQgNTUuMzUgOTUuNDcgNTIuMDEgOTkuNTRDNDkuNSAxMDIuNiA0My45OSAxMDAuMyA0MS4xMSA5OC44NUMzNi4xMSA5Ni4zNCAzMS4yNyA5My40OCAyNi4yIDkxLjEyQzIzLjE4IDg5LjcxIDIwLjIgODguMTYgMTYuODYgODcuNjJDMTIuODggODYuOTggNy4zOSA4Ny45NiA2LjA5IDkyLjQ3QzUuNjMgOTQuMDQgNS44IDk1LjkxIDYuNSA5Ny4zNkM4LjU5IDEwMS42OSAxMy4wNyAxMDMuNCAxNy41IDEwNC4zOEMyMC40OSAxMDUuMDQgMjUuMzggMTA0Ljg1IDI4LjYgMTA1LjA0QzM1LjcxIDEwNS40NSA0Mi45OSAxMDUuODkgNDkuODcgMTA3Ljg0QzUzLjA2IDEwOC43NCA1Ni4zNCAxMDkuNzMgNTkuMTMgMTExLjU5QzYxIDExMi44NCA2Mi44MiAxMTQuMjIgNjQuMTUgMTE2LjA5QzY3LjAxIDEyMC4xMyA2Ny45NyAxMjcuMDcgNjUuMDQgMTMxLjMzQzYyLjEyIDEzNS41NiA1Ni43MiAxMzUuMjUgNTIuMjkgMTM0LjM5QzQ4LjQxIDEzMy42NCA0NS4xMSAxMzEuMTkgNDEuODUgMTI5LjFDMzYuNSAxMjUuNjkgMzEuNiAxMjEuODQgMjYuMTIgMTE4LjU3QzIxLjgxIDExNiAxMi45NiAxMTUuODQgMTEuNDQgMTIxLjg1QzEwLjc2IDEyNC41MyAxMi4xOCAxMjcuNCAxMy44IDEyOS40NUMxNi45MyAxMzMuMzcgMjMuMzUgMTM1Ljg5IDI4LjE4IDEzNi44NEMzNC45OCAxMzguMTYgNDEuNzkgMTM5LjI4IDQ4LjY0IDE0MC4zNUM1My43NyAxNDEuMTYgNTkuMSAxNDIgNjMuODUgMTQ0LjIzQzY4LjU0IDE0Ni40MyA3My4xNCAxNTEuMzQgNzYuMSAxNTUuNTNDNzcuNzQgMTU3Ljg1IDc5LjQgMTYwLjI2IDgwLjM5IDE2Mi45NUM4MS4yMSAxNjUuMTggODIuMzQgMTY5LjA5IDgwLjkyIDE3MS4yN0M3OC43MSAxNzQuNjQgNzMuMTkgMTcyLjQzIDcwLjQ1IDE3MC45NkM2Ni4yNiAxNjguNzEgNjIuNzMgMTY1LjMyIDU5LjQ0IDE2MS45M0M1Ni4zNSAxNTguNzUgNTMuNDcgMTU1LjQxIDQ5LjQzIDE1My40QzQ1LjE5IDE1MS4yOSAzOS42MiAxNTEuMzYgMzguNzEgMTU3LjA4QzM4LjQ1IDE1OC43MyAzOS4zIDE2MC43NyA0MC4xNSAxNjIuMTRDNDIuMTUgMTY1LjMxIDQ2Ljg4IDE2OC44NCA1MC4xMyAxNzAuNjlDNTguNjcgMTc1LjU3IDY4LjY3IDE3NS45MSA3OC4wMiAxNzguMDRDNzguODQgMTc4LjIzIDc5LjY4IDE3OC4yNSA4MC41IDE3OC40NUM4NC4wOSAxNzkuMyA4Ny43MyAxODAuMDQgOTEuMjggMTgxLjAzQzkzLjg3IDE4MS43NSA5Ni44NiAxODMuMTYgOTkuNDggMTgzLjM0WiIvPjwvc3ZnPg==">
+<style>  :root{
+    /* ── 配色：Volvo Experience System（Volvo Group 品牌规范 · Colors）
+       主色 Volvo Dark Blue #202A44 ｜ 正文 Black #141414 ｜ 中性灰 Grey One–Four
+       点缀 Sand / Teal / Sea 小面积使用 ── */
+    --font-ui:system-ui,sans-serif; /* 不指定具体字体，直接使用浏览器/系统默认字体 */
+    --mono:"Cascadia Code","JetBrains Mono","SF Mono",Consolas,"Liberation Mono","Microsoft YaHei",monospace;
+
+    --navy:#202A44;
+    --navy-deep:#182036;
+    --navy-soft:#EEF1F6;
+    --accent:#2A609D;
+
+    --ink:#141414;
+    --ink-2:#53565A;      /* Grey Four：次要文字，白底约 7.4:1 */
+    --muted:#6C6F72;      /* 辅助说明文字：白底约 5.1:1，满足 WCAG AA 4.5:1 */
+    --line:#E1DFDD;
+    --line-2:#C9C7C4;
+
+    --teal:#1E6659;
+    --teal-2:#8DC9BF;
+    --teal-4:#50A294;
+    --sand:#7D5638;
+    --sand-3:#D8BEA4;
+    --sand-4:#F4EEE6;
+    --sea:#1B365D;
+    --leaf:#78B833;
+
+    --success:#177844;
+    --success-soft:#EBF5EE;
+
+    --bg:#FFFFFF;
+    --surface:#FFFFFF;
+    --surface-2:#FAFAFA;
+
+    /* ── 字号阶梯（Volvo Web · Typography：一律 rem，跟随浏览器文字大小设置）
+       12 微文案 ｜ 13 辅助说明 ｜ 15 控件 ｜ 16 正文 ｜ 20 卡片标题 ｜ 24 小节 ｜ 24–32 页头 */
+    --fs-xs:.75rem;
+    --fs-sm:.8125rem;
+    --fs-md:.9375rem;
+    --fs-base:1rem;
+    --fs-lg:1.25rem;
+    --fs-xl:1.5rem;
+    --fs-2xl:clamp(1.5rem, 1.15rem + 1.1vw, 2rem);
+
+    /* ── 间距与布局（Volvo Web · Layout）
+       间距档 4/8/12/16/24/32 ｜ 页边距 16 → 64 流式 ｜ 右栏 368–464 ｜ ≥1024 才并排 */
+    --sp-1:.25rem;
+    --sp-2:.5rem;
+    --sp-3:.75rem;
+    --sp-4:1rem;
+    --sp-5:1.5rem;
+    --sp-6:2rem;
+    --content-max:100rem;
+    --pagemargin:clamp(1rem, 4vw, 4rem);
+    --pad-inline:max(var(--pagemargin), calc((100% - var(--content-max)) / 2 + var(--pagemargin)));
+    --sidebar:min(clamp(23rem, 30vw, 29rem), 36vw);
+    --touch:2.75rem;      /* 44px：Apple HIG 触控目标，同时满足 WCAG 2.5.5（AAA） */
+
+    --radius:.1875rem;
+    --shadow:none;
+
+    --terminal:#202A44;
+    --terminal-2:#26314E;
+    --term-ink:#E9EDF5;
+
+    /* Category 色：只用于命令拆解的小圆点 */
+    --c-input:#2A609D;
+    --c-sub:#50A294;
+    --c-codec:#78B833;
+    --c-quality:#AC8464;
+    --c-audio:#476896;
+    --c-misc:#888B8D;
+    --c-out:#202A44;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:100%}
+  [hidden]{display:none!important}
+  body{
+    margin:0;
+    font-family:var(--font-ui);
+    font-size:var(--fs-base);
+    line-height:1.5;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    min-height:100vh;
+    min-height:100dvh;
+  }
+  .bg-deco{position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--bg)}
+  .bg-deco::after{display:none}
+  button,input,select{font:inherit;color:inherit}
+  button{cursor:pointer}
+  code{font-family:var(--mono)}
+  /* Volvo 系统图标：24×24 网格（16px 用小尺寸简化版），实心/线性双版本，颜色跟随 currentColor */
+  .ico{display:inline-block;flex:none;vertical-align:middle}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  ::selection{background:#D8E1EB;color:#141414}
+  .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    padding:1.5rem var(--pad-inline) 1.25rem;
+    display:flex;align-items:center;justify-content:space-between;gap:var(--sp-4);flex-wrap:wrap;
+    border-bottom:1px solid var(--line);background:#fff;
+  }
+  .brand{display:flex;align-items:center;gap:var(--sp-3);min-width:0}
+  .brand-mark{
+    width:3.5rem;height:3.5rem;color:var(--navy);
+    display:grid;place-items:center;flex:none;
+  }
+  .brand-mark svg{display:block;width:2.75rem;height:2.75rem}
+  .brand h1{margin:0;font-size:var(--fs-2xl);font-weight:800;letter-spacing:.02em;line-height:1.2;color:var(--ink)}
+  .brand .kicker{margin:.1875rem 0 0;font:600 var(--fs-xs)/1.35 var(--mono);letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+  .top-actions{display:flex;align-items:center;gap:var(--sp-2);flex-wrap:wrap}
+  .os-switch{display:inline-flex;padding:.125rem;gap:.125rem;background:#F2F2F1;border:1px solid var(--line);border-radius:var(--radius)}
+  .os-switch button{
+    border:0;background:transparent;height:2.25rem;padding:0 .875rem;border-radius:.125rem;
+    font-size:var(--fs-sm);font-weight:600;color:var(--ink-2);white-space:nowrap;
+    transition:background .18s, color .18s;
+  }
+  .os-switch button:hover{color:var(--ink)}
+  .os-switch button[aria-pressed="true"]{background:var(--ink);color:#FFFFFF}
+  .reset-btn{
+    display:inline-flex;align-items:center;gap:.375rem;height:2.25rem;padding:0 .875rem;
+    border:1px solid var(--line);background:#FFFFFF;border-radius:var(--radius);
+    font-size:var(--fs-sm);font-weight:600;color:var(--ink-2);transition:background .18s,border-color .18s,color .18s;
+  }
+  .reset-btn:hover{border-color:var(--ink);color:var(--ink)}
+  .reset-btn .ico{width:1rem;height:1rem}
+
+  /* ---------- layout ---------- */
+  .workspace{
+    padding:var(--sp-5) var(--pad-inline) var(--sp-6);
+    display:grid;grid-template-columns:minmax(0,1fr) var(--sidebar);
+    gap:clamp(1rem, 2vw, 2rem);align-items:start;
+  }
+  .config{display:flex;flex-direction:column;gap:var(--sp-4);min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.125rem, 1rem + .5vw, 1.625rem);min-width:0;
+  }
+  .foldcard{padding:clamp(.875rem, .75rem + .4vw, 1.125rem) clamp(1.125rem, 1rem + .5vw, 1.625rem)}
+  .step-head{display:flex;align-items:center;gap:var(--sp-3)}
+  .card > .step-head{margin-bottom:var(--sp-4)}
+  /* 分区图标：Volvo 系统图标（24×24 网格，此处显示 20px）；线性为默认态，折叠区展开时换实心 + 反白底 */
+  .step-ico{
+    flex:none;width:2.25rem;height:2.25rem;display:grid;place-items:center;
+    border:1px solid var(--line);border-radius:var(--radius);background:var(--surface-2);color:var(--navy);
+    transition:background .18s,border-color .18s,color .18s;
+  }
+  .step-ico svg{width:1.25rem;height:1.25rem;display:block}
+  .step-ico .ico-filled{display:none}
+  .card-toggle[aria-expanded="true"] .step-ico{background:var(--navy);border-color:var(--navy);color:#FFFFFF}
+  .card-toggle[aria-expanded="true"] .step-ico .ico-lined{display:none}
+  .card-toggle[aria-expanded="true"] .step-ico .ico-filled{display:block}
+  .step-titles{flex:1;min-width:0;display:block}
+  .step-titles h2,.card-h{margin:0;display:block;font-size:var(--fs-lg);font-weight:600;letter-spacing:.01em;color:var(--ink);line-height:1.4}
+  .step-titles p,.card-p{
+    margin:.1875rem 0 0;display:block;font-size:var(--fs-sm);font-weight:400;color:var(--muted);line-height:1.55;
+    white-space:normal;
+  }
+  .card-toggle{
+    display:flex;align-items:center;gap:var(--sp-3);width:100%;padding:0;border:0;background:none;
+    text-align:left;border-radius:var(--radius);
+  }
+  .card-toggle .chev{
+    flex:none;width:2rem;height:2rem;border:1px solid var(--line);border-radius:var(--radius);background:#fff;
+    display:grid;place-items:center;color:var(--ink-2);
+    transition:transform .28s cubic-bezier(.25,.7,.25,1), background .18s, border-color .18s;
+  }
+  .card-toggle:hover .chev{background:var(--navy-soft);border-color:var(--line-2)}
+  .card-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+  .chev .ico{width:1rem;height:1rem;display:block}
+  .chev .ch-filled{display:none}
+  .card-toggle[aria-expanded="true"] .chev .ch-lined{display:none}
+  .card-toggle[aria-expanded="true"] .chev .ch-filled{display:block}
+  .card-toggle[aria-expanded="true"] .chev{background:var(--navy);border-color:var(--navy);color:#FFFFFF}
+
+  .fold{display:grid;grid-template-rows:0fr;transition:grid-template-rows .34s cubic-bezier(.25,.7,.25,1)}
+  .fold.open{grid-template-rows:1fr}
+  .fold-inner{overflow:hidden;min-height:0}
+  .fold-body{padding-top:var(--sp-4)}
+
+  /* ---------- 01 assets ---------- */
+  .drop-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--sp-3)}
+  .drop-slot{
+    border:1px dashed var(--line-2);border-radius:var(--radius);padding:var(--sp-3) var(--sp-4) var(--sp-4);
+    background:var(--surface-2);min-width:0;
+    transition:border-color .18s, background .18s, box-shadow .18s;
+  }
+  .drop-slot:hover{border-color:var(--muted);background:#fff}
+  .drop-slot.dragover{border-color:var(--navy);border-style:solid;background:var(--navy-soft);box-shadow:0 0 0 3px rgba(32,42,68,.08)}
+  .slot-head{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-2);margin-bottom:var(--sp-2);min-height:1.125rem}
+  .slot-kind{display:inline-flex;align-items:center;gap:.375rem;font-size:var(--fs-sm);font-weight:600;color:var(--ink-2);letter-spacing:.02em}
+  .slot-kind::before{content:"";width:.3125rem;height:.3125rem;border-radius:50%;background:var(--line-2)}
+  .drop-slot[data-kind="video"] .slot-kind::before{background:var(--navy)}
+  .drop-slot[data-kind="sub"] .slot-kind::before{background:var(--sand)}
+  .slot-badge{
+    font:600 var(--fs-xs)/1.5 var(--mono);letter-spacing:.02em;color:var(--muted);
+    background:transparent;border:1px solid var(--line);border-radius:.125rem;padding:.0625rem .375rem;white-space:nowrap;
+  }
+  .slot-badge.ready{color:var(--success);background:var(--success-soft);border-color:#C9E3D1}
+  .slot-body{display:flex;align-items:center;gap:.625rem;width:100%;padding:.125rem 0;border:0;background:none;text-align:left;border-radius:var(--radius)}
+  .file-glyph{width:2.5rem;height:2.5rem;border-radius:.125rem;display:grid;place-items:center;flex:none;transition:background .18s,color .18s}
+  .file-glyph.video{background:var(--navy-soft);color:var(--navy)}
+  .file-glyph.sub{background:var(--sand-4);color:var(--sand)}
+  .file-glyph svg{width:1.5rem;height:1.5rem;display:block}
+  /* 图标状态：未选素材时用线性版（lined），已选素材切换实心版（filled）+ 反白底，对应「激活/选中」用法 */
+  .file-glyph .glyph-filled{display:none}
+  .drop-slot.is-ready .file-glyph .glyph-lined{display:none}
+  .drop-slot.is-ready .file-glyph .glyph-filled{display:block}
+  .drop-slot.is-ready .file-glyph.video{background:var(--navy);color:#FFFFFF}
+  .drop-slot.is-ready .file-glyph.sub{background:var(--sand);color:#FFFFFF}
+  .file-meta{min-width:0;display:flex;flex-direction:column;gap:.125rem;flex:1}
+  .file-meta strong{font-size:var(--fs-md);font-weight:600;color:var(--ink);line-height:1.4;overflow-wrap:anywhere}
+  .file-meta small{font-size:var(--fs-sm);color:var(--muted);line-height:1.45}
+  .slot-path{
+    margin-top:.625rem;display:flex;align-items:center;gap:.375rem;height:2.25rem;padding:0 .625rem;
+    background:#fff;border:1px solid var(--line);border-radius:.125rem;
+    transition:border-color .18s, box-shadow .18s;
+  }
+  .slot-path:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(32,42,68,.08)}
+  .slot-path .ico{width:1rem;height:1rem;color:var(--muted);flex:none}
+  .slot-path input{flex:1;min-width:0;border:0;outline:0;background:none;padding:0;font:.875rem/1.2 var(--mono);color:var(--ink-2)}
+  .slot-path input::placeholder{color:var(--muted)}
+  .out-row{display:flex;align-items:center;gap:.625rem;margin-top:var(--sp-4);min-width:0;flex-wrap:wrap}
+  .out-row > label{flex:none;display:inline-flex;align-items:center;gap:.375rem;font-size:var(--fs-sm);font-weight:600;color:var(--ink-2);white-space:nowrap}
+  .out-row > label .ico{width:1rem;height:1rem;color:var(--muted)}
+  .out-input-wrap{
+    flex:1 1 12rem;min-width:0;display:flex;align-items:center;height:2.25rem;padding:0 .625rem;
+    background:#fff;border:1px solid var(--line);border-radius:.125rem;
+    transition:background .18s,border-color .18s,box-shadow .18s;
+  }
+  .out-input-wrap:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(32,42,68,.08)}
+  .out-input-wrap input{flex:1;min-width:0;border:0;outline:0;background:none;padding:0;font:.9375rem/1.2 var(--mono);color:var(--ink)}
+  .out-input-wrap input::placeholder{color:var(--muted)}
+
+  /* ---------- 02 encoder ---------- */
+  .enc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.75rem}
+  .enc-card{position:relative;display:block;cursor:pointer;min-width:0}
+  .enc-card input{position:absolute;width:1px;height:1px;opacity:0;clip-path:inset(50%);pointer-events:none}
+  .enc-inner{
+    display:flex;flex-direction:column;gap:.125rem;padding:.875rem .875rem .75rem;min-height:6.5rem;height:100%;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    transition:border-color .18s, background .18s, box-shadow .18s, transform .18s;
+  }
+  .enc-card:hover .enc-inner{border-color:var(--muted);transform:translateY(-1px)}
+  .enc-card input:checked + .enc-inner{
+    border-color:var(--navy);background:var(--navy-soft);
+    box-shadow:0 0 0 1px var(--navy) inset;
+  }
+  .enc-card input:focus-visible + .enc-inner{outline:2px solid var(--accent);outline-offset:2px}
+  .enc-top{display:flex;align-items:center;justify-content:space-between;gap:.25rem}
+  .enc-name{font-size:1rem;font-weight:600;letter-spacing:.01em;color:var(--ink);line-height:1.4}
+  .enc-radio{width:1rem;height:1rem;border-radius:50%;border:1.5px solid var(--line-2);background:#fff;display:grid;place-items:center;flex:none;transition:background .18s,border-color .18s}
+  .enc-radio::after{content:"";width:.4375rem;height:.4375rem;border-radius:50%;background:#fff;transform:scale(0);transition:transform .18s}
+  .enc-card input:checked + .enc-inner .enc-radio{background:var(--navy);border-color:var(--navy)}
+  .enc-card input:checked + .enc-inner .enc-radio::after{transform:scale(1)}
+  .enc-code{font:.8125rem/1.45 var(--mono);color:var(--muted);overflow-wrap:anywhere}
+  .enc-tagline{margin-top:auto;padding-top:.5rem;display:flex;align-items:flex-start;gap:.375rem;font-size:var(--fs-sm);font-weight:600;color:var(--ink-2);letter-spacing:.01em;line-height:1.4}
+  .enc-tagline::before{content:"";width:.25rem;height:.25rem;border-radius:50%;background:var(--line-2);flex:none;margin-top:.45em;transition:background .18s}
+  .enc-card input:checked + .enc-inner .enc-tagline{color:var(--navy)}
+  .enc-card input:checked + .enc-inner .enc-tagline::before{background:var(--sand)}
+
+  /* 编码器分组：软件 / 硬件 */
+  .enc-group + .enc-group{margin-top:var(--sp-5);padding-top:var(--sp-5);border-top:1px solid var(--line)}
+  .enc-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:.25rem .75rem;flex-wrap:wrap;margin-bottom:var(--sp-3)}
+  .enc-group-title{display:inline-flex;align-items:center;gap:.4375rem;font-size:var(--fs-md);font-weight:600;color:var(--ink);white-space:nowrap}
+  .enc-group-title::before{content:"";width:.3125rem;height:.3125rem;background:var(--navy);flex:none}
+  .enc-group.hw .enc-group-title::before{background:var(--sand)}
+  .enc-group-note{font-size:var(--fs-sm);color:var(--muted);line-height:1.55}
+  .hw-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:.375rem .875rem;flex-wrap:wrap;margin-bottom:var(--sp-3)}
+  .hw-vendors{display:flex;min-width:0;max-width:100%;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none}
+  .hw-vendors::-webkit-scrollbar{display:none}
+  .hw-vendor{
+    position:relative;flex:none;border:0;background:none;padding:.25rem .875rem .625rem;border-radius:0;
+    font-size:var(--fs-md);font-weight:600;color:var(--muted);white-space:nowrap;letter-spacing:.01em;
+    transition:color .16s;
+  }
+  .hw-vendor:first-child{padding-left:0}
+  .hw-vendor:hover{color:var(--ink)}
+  .hw-vendor[aria-pressed="true"]{color:var(--ink)}
+  .hw-vendor[aria-pressed="true"]::after{content:"";position:absolute;left:.875rem;right:.875rem;bottom:-1px;height:2px;background:var(--navy)}
+  .hw-vendor:first-child[aria-pressed="true"]::after{left:0}
+  /* 当前选中的编码器在另一个厂商页里时，给原标签留一个标记点 */
+  .hw-vendor.has-selection::before{content:"";position:absolute;top:.25rem;right:.1875rem;width:.3125rem;height:.3125rem;border-radius:50%;background:var(--teal-4)}
+  .hw-vendor:first-child.has-selection::before{right:0}
+  .hw-hint{flex:1 1 14rem;min-width:0;font-size:var(--fs-sm);line-height:1.6;color:var(--muted);text-align:right}
+  .hw-panel[hidden]{display:none}
+  /* 厂商不提供的编码器：保留位置，禁用并说明原因 */
+  .enc-card.is-unsupported{cursor:not-allowed}
+  .enc-card.is-unsupported .enc-inner{border-style:dashed;background:var(--surface-2)}
+  .enc-card.is-unsupported:hover .enc-inner{border-color:var(--line);transform:none}
+  .enc-card.is-unsupported .enc-name{color:var(--muted)}
+  .enc-card.is-unsupported .enc-code{color:var(--line-2)}
+  .enc-card.is-unsupported .enc-radio{opacity:.35}
+  .enc-card.is-unsupported .enc-tagline{color:var(--muted);font-weight:400}
+  .enc-card.is-unsupported .enc-tagline::before{background:var(--line-2)}
+
+  .quality{margin-top:var(--sp-4);padding-top:var(--sp-4);border-top:1px solid var(--line)}
+  .q-head{display:flex;align-items:center;justify-content:space-between;gap:.625rem;flex-wrap:wrap}
+  .q-title{display:inline-flex;align-items:center;gap:.4375rem;font-size:var(--fs-md);font-weight:600;color:var(--ink)}
+  .q-code{font:400 var(--fs-xs)/1.5 var(--mono);color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);border-radius:.125rem;padding:.0625rem .375rem;letter-spacing:.03em}
+  .q-badge{
+    display:inline-flex;align-items:baseline;gap:.375rem;padding:.1875rem .5625rem;border-radius:.125rem;
+    background:var(--navy);color:#FFFFFF;
+    font-size:var(--fs-sm);font-weight:600;line-height:1.45;white-space:nowrap;
+  }
+  .q-badge b{font:600 .875rem/1.45 var(--mono)}
+  .q-badge i{font-style:normal;font-weight:400;opacity:.8}
+  .q-badge i::before{content:"·";margin-right:.3125rem;opacity:.7}
+
+  .range{
+    -webkit-appearance:none;appearance:none;display:block;width:100%;height:1.5rem;margin:.375rem 0 0;padding:0;
+    background:transparent;cursor:pointer;--p:50%;
+  }
+  .range:focus{outline:none}
+  .range::-webkit-slider-runnable-track{
+    height:.25rem;border-radius:0;
+    background:linear-gradient(to right, var(--navy) 0%, var(--navy) var(--p), var(--line) var(--p), var(--line) 100%);
+  }
+  .range::-webkit-slider-thumb{
+    -webkit-appearance:none;appearance:none;width:1rem;height:1rem;margin-top:-.375rem;border-radius:.125rem;
+    background:#FFFFFF;border:2px solid var(--navy);box-shadow:none;
+    transition:transform .15s, box-shadow .15s;
+  }
+  .range:hover::-webkit-slider-thumb{transform:scale(1.08)}
+  .range:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(32,42,68,.16)}
+  .range::-moz-range-track{height:.25rem;border-radius:0;background:var(--line)}
+  .range::-moz-range-progress{height:.25rem;border-radius:0;background:var(--navy)}
+  .range::-moz-range-thumb{width:.8125rem;height:.8125rem;border-radius:.125rem;background:#FFFFFF;border:2px solid var(--navy);box-shadow:none}
+  .q-scale{display:flex;justify-content:space-between;gap:.625rem;flex-wrap:wrap;margin-top:.125rem;font-size:var(--fs-xs);color:var(--muted);line-height:1.55;letter-spacing:.01em}
+  .q-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--sp-3);margin-top:var(--sp-4)}
+  .field{display:flex;flex-direction:column;gap:.375rem;min-width:0}
+  .field-label{font-size:var(--fs-sm);font-weight:600;color:var(--ink-2);letter-spacing:.02em;line-height:1.5}
+  .select,.text-input{
+    width:100%;height:2.25rem;border:1px solid var(--line);border-radius:.125rem;background-color:#fff;
+    padding:0 .75rem;font-size:var(--fs-md);font-weight:600;color:var(--ink);
+    transition:border-color .18s, box-shadow .18s;
+  }
+  .select{
+    -webkit-appearance:none;appearance:none;cursor:pointer;padding-right:2rem;text-overflow:ellipsis;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='%2353565A' d='M1.1465 4.6465a.5.5 0 0 1 .707 0L8 10.7929l6.1464-6.1464a.5001.5001 0 0 1 .7072.707L8 12.2072 1.1465 5.3536a.5.5 0 0 1 0-.7072'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right .625rem center;background-size:1rem 1rem;
+  }
+  .select:hover,.text-input:hover{border-color:var(--muted)}
+  .select:focus,.text-input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(32,42,68,.08)}
+  .text-input{font-weight:600}
+  .text-input::placeholder{color:var(--muted);font-weight:400}
+
+  /* ---------- 03 style ---------- */
+  .style-top{
+    display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);
+    padding:.875rem var(--sp-4);background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);
+  }
+  .style-top strong{display:block;font-size:var(--fs-md);font-weight:600;color:var(--ink);line-height:1.45}
+  .style-top small{display:block;margin-top:.125rem;font-size:var(--fs-sm);color:var(--muted);line-height:1.55}
+  .switch{position:relative;display:inline-flex;flex:none;cursor:pointer}
+  .switch input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+  .switch-track{width:2.25rem;height:1.25rem;border-radius:99px;background:var(--line-2);position:relative;transition:background .2s;display:block}
+  .switch-track::after{content:"";position:absolute;top:.125rem;left:.125rem;width:1rem;height:1rem;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(20,20,20,.25);transition:transform .2s}
+  .switch input:checked + .switch-track{background:var(--navy)}
+  .switch input:checked + .switch-track::after{transform:translateX(1rem)}
+  .switch input:focus-visible + .switch-track{outline:2px solid var(--accent);outline-offset:2px}
+  .switch input:disabled + .switch-track{opacity:.4}
+  .style-tip{margin:.625rem 0 0;padding:.625rem .75rem;border:0;border-left:2px solid var(--sand);border-radius:0;background:var(--sand-4);font-size:var(--fs-sm);line-height:1.65;color:#6B4B30}
+  .style-preview{margin-top:var(--sp-3);transition:opacity .2s, filter .2s}
+  .preview-scene{
+    position:relative;height:9.375rem;border-radius:.125rem;overflow:hidden;
+    background:
+      radial-gradient(60% 88% at 80% 12%, rgba(141,201,191,.42), transparent 58%),
+      radial-gradient(78% 96% at 6% 100%, rgba(42,96,157,.58), transparent 62%),
+      linear-gradient(158deg,#182036 0%, #202A44 48%, #0D1220 100%);
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);
+  }
+  .preview-scene::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+    background:repeating-linear-gradient(0deg, rgba(255,255,255,.03) 0 1px, transparent 1px 3px);
+  }
+  .preview-tag{position:absolute;left:.875rem;top:.75rem;z-index:2;font:600 var(--fs-xs)/1.4 var(--mono);letter-spacing:.16em;color:rgba(233,237,245,.6)}
+  .preview-line{
+    position:absolute;left:0;right:0;bottom:1rem;z-index:2;padding:0 .875rem;text-align:center;
+    font-weight:600;font-size:1.25rem;line-height:1.35;letter-spacing:.02em;color:#fff;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    paint-order:stroke fill;-webkit-text-stroke:1.1px #05070D;
+    transition:color .18s, font-size .18s, bottom .18s;
+  }
+  .style-fields{margin-top:var(--sp-4);display:flex;flex-direction:column;gap:var(--sp-4);transition:opacity .2s, filter .2s}
+  .style-body.off .style-preview,.style-body.off .style-fields{opacity:.4;filter:saturate(.3)}
+  .style-body.off .style-fields{pointer-events:none}
+  .sf-row{display:grid;gap:var(--sp-3)}
+  .sf-row.one{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
+  .sf-row.two{grid-template-columns:repeat(auto-fit,minmax(6rem,1fr))}
+  .swatches{display:flex;align-items:center;gap:0;height:2.75rem;margin-left:-.25rem}
+  /* 色板按钮：视觉圆点 28px，点击热区 44×44（触控标准），圆点用 ::before 画 */
+  .swatch{
+    width:2.75rem;height:2.75rem;padding:0;border:0;border-radius:50%;background:none;
+    display:grid;place-items:center;flex:none;position:relative;
+  }
+  .swatch::before{
+    content:"";position:absolute;width:1.75rem;height:1.75rem;border-radius:50%;
+    background:var(--sw);border:1px solid rgba(20,20,20,.18);
+    transition:transform .15s, box-shadow .15s;
+  }
+  .swatch:hover::before{transform:scale(1.06)}
+  .swatch[aria-pressed="true"]::before{box-shadow:0 0 0 .125rem var(--surface), 0 0 0 .25rem var(--navy)}
+  .swatch svg{position:relative;width:1rem;height:1rem;opacity:0;color:#141414;display:block;transition:opacity .15s}
+  .swatch[data-color="white"] svg{color:#202A44}
+  .swatch[aria-pressed="true"] svg{opacity:1}
+  .mini{display:flex;flex-direction:column;min-width:0}
+  .mini-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+  .mini-head > span{font-size:var(--fs-sm);font-weight:600;color:var(--ink-2);letter-spacing:.02em}
+  .mini-head output{font:600 var(--fs-sm)/1.5 var(--mono);color:var(--navy);background:var(--navy-soft);border-radius:.125rem;padding:.0625rem .375rem}
+  .mini .range{height:1.375rem;margin-top:.1875rem}
+
+  /* ---------- 04 advanced ---------- */
+  .adv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+  .adv-item.wide{grid-column:1/-1}
+  .adv-item{
+    display:flex;align-items:flex-start;justify-content:space-between;gap:.625rem;
+    padding:.875rem var(--sp-4);background:#fff;border:1px solid var(--line);border-radius:var(--radius);cursor:pointer;min-width:0;
+    transition:border-color .18s, opacity .18s;
+  }
+  .adv-item:hover{border-color:var(--muted)}
+  .adv-item strong{display:block;font-size:var(--fs-md);font-weight:600;color:var(--ink);line-height:1.5}
+  .adv-item strong code{font-weight:400;font-size:var(--fs-xs);color:var(--ink-2);background:#F2F2F1;border-radius:.125rem;padding:.0625rem .3125rem;margin-left:.1875rem;white-space:nowrap}
+  .adv-item small{display:block;margin-top:.1875rem;font-size:var(--fs-sm);line-height:1.6;color:var(--muted)}
+  .adv-item .switch{margin-top:.0625rem}
+  .adv-item.is-disabled{opacity:.55;cursor:not-allowed}
+  .adv-item.is-disabled:hover{border-color:var(--line)}
+
+  /* ---------- right panel ---------- */
+  .output-panel{display:flex;flex-direction:column;gap:var(--sp-4);min-width:0}
+  /* Volvo Layout：低于 lg（1024px）右栏与主内容堆叠；≥ lg 才吸顶 */
+  @media (min-width:1024px) and (min-height:780px){
+    .output-panel{position:sticky;top:var(--sp-4)}
+  }
+  .terminal{
+    background:var(--terminal);border-radius:var(--radius);overflow:hidden;
+    box-shadow:0 24px 48px -34px rgba(16,22,38,.6), 0 1px 2px rgba(16,22,38,.14);
+  }
+  .term-bar{display:flex;align-items:center;justify-content:space-between;gap:.625rem;padding:.5rem .5rem .5rem var(--sp-4);background:var(--terminal-2);border-bottom:1px solid rgba(255,255,255,.08)}
+  .term-left{display:flex;align-items:center;gap:.75rem;min-width:0}
+  .term-dots{display:flex;gap:.3125rem;flex:none}
+  .term-dots i{width:.4375rem;height:.4375rem;border-radius:50%;display:block;background:rgba(233,237,245,.22)}
+  .term-dots i:nth-child(3){background:var(--teal-2)}
+  .term-title{font:600 var(--fs-xs)/1.4 var(--mono);letter-spacing:.14em;color:rgba(233,237,245,.6);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .copy-btn{
+    flex:none;display:inline-flex;align-items:center;gap:.375rem;height:2.25rem;padding:0 .875rem;
+    border:1px solid rgba(233,237,245,.22);border-radius:.125rem;background:transparent;
+    color:#E9EDF5;font-size:var(--fs-sm);font-weight:600;white-space:nowrap;
+    transition:background .18s, border-color .18s, color .18s;
+  }
+  .copy-btn:hover{background:rgba(233,237,245,.1);border-color:rgba(233,237,245,.42)}
+  .copy-btn .ico{width:1rem;height:1rem;display:block}
+  .copy-btn .ico-check{display:none}
+  .copy-btn.copied{background:rgba(141,201,191,.16);border-color:rgba(141,201,191,.55);color:#C9E9E2}
+  .copy-btn.copied .ico-copy{display:none}
+  .copy-btn.copied .ico-check{display:block}
+  /* 命令区不设 max-height 截断：长命令直接换行展开（WCAG 1.4.12 文本间距 / 1.4.10 重排） */
+  .term-code{
+    margin:0;padding:1.125rem 1.125rem 1.25rem calc(1.125rem + 1.5em);
+    font:.875rem/1.8 var(--mono);color:var(--term-ink);
+    white-space:pre-wrap;overflow-wrap:anywhere;text-indent:-1.5em;
+    min-height:7.5rem;tab-size:2;
+  }
+  .t-cmd{color:#FFFFFF;font-weight:600}
+  .t-flag{color:#8DC9BF}
+  .t-val{color:#C3D2D6}
+  .t-path{color:#D8BEA4}
+  .t-out{color:#FFFFFF;font-weight:600}
+  .t-filter{color:#C8E691}
+  .tok-group{white-space:nowrap}
+  .term-foot{display:flex;align-items:center;gap:.5rem;padding:.625rem var(--sp-4);border-top:1px solid rgba(255,255,255,.08);font-size:var(--fs-xs);line-height:1.5;color:rgba(233,237,245,.62);letter-spacing:.02em}
+  .term-foot .sep{color:rgba(233,237,245,.25)}
+  .live-dot{width:.375rem;height:.375rem;flex:none;border-radius:50%;background:var(--teal-2);animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+  .legend-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.125rem 1.25rem 1rem}
+  .legend-head{display:flex;align-items:baseline;justify-content:space-between;gap:.625rem}
+  .legend-head h3{margin:0;font-size:var(--fs-base);font-weight:600;letter-spacing:.01em;color:var(--ink)}
+  .legend-head span{font-size:var(--fs-xs);color:var(--muted)}
+  .legend{list-style:none;margin:.5rem 0 0;padding:0}
+  .legend li{display:grid;grid-template-columns:.4375rem minmax(0,1fr) auto;align-items:start;column-gap:.625rem;row-gap:.125rem;padding:.625rem 0;border-bottom:1px solid #F0EFEE}
+  .legend li:last-child{border-bottom:0;padding-bottom:.0625rem}
+  .lg-dot{width:.375rem;height:.375rem;border-radius:50%;background:var(--dot,#888B8D);margin-top:.5rem}
+  .legend code{min-width:0;font-size:var(--fs-sm);line-height:1.6;color:var(--ink);white-space:normal;overflow-wrap:anywhere}
+  .lg-desc{font-size:var(--fs-sm);line-height:1.6;color:var(--muted);white-space:normal;text-align:right}
+  .note{display:flex;align-items:flex-start;gap:.5625rem;margin-top:.75rem;padding:.75rem var(--sp-4);border:0;border-left:2px solid var(--navy);border-radius:0;background:var(--navy-soft)}
+  .note .ico{flex:none;width:1rem;height:1rem;margin-top:.1875rem;color:var(--navy)}
+  .note p{margin:0;font-size:var(--fs-sm);line-height:1.7;color:var(--ink-2)}
+  .note b{font-weight:600;color:var(--ink)}
+  .note code{font-size:var(--fs-xs);color:var(--navy);background:#DDE3ED;border-radius:.125rem;padding:.0625rem .3125rem}
+
+  /* ---------- footer ---------- */
+  .page-foot{
+    margin:.375rem auto 0;padding:var(--sp-4) var(--pad-inline) var(--sp-5);
+    display:flex;align-items:center;justify-content:space-between;gap:.625rem;flex-wrap:wrap;
+    border-top:1px solid var(--line);
+    font-size:var(--fs-xs);line-height:1.6;color:var(--muted);letter-spacing:.02em;
+  }
+
+  /* ---------- responsive（Volvo 断点：sm <480 ｜ md 480–1023 ｜ lg 1024–1599 ｜ xl ≥1600） ---------- */
+  /* lg 窄段（1024–1279）：右栏已并排但主栏不宽，编码器卡片 4 → 2 列 */
+  @media (max-width:1279.98px){
+    .enc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  /* < lg（1024）：右栏与主内容堆叠，命令区提到最前 */
+  @media (max-width:1023.98px){
+    .workspace{grid-template-columns:minmax(0,1fr);gap:var(--sp-4)}
+    .output-panel{position:static;order:-1}
+    .term-code{min-height:5rem}
+  }
+  /* md 窄段（<768）：卡片内两列网格收成单列 */
+  @media (max-width:767.98px){
+    .drop-grid,.adv-grid,.q-row,.sf-row.one{grid-template-columns:minmax(0,1fr)}
+    .hw-hint{flex-basis:100%;text-align:left}
+    .lg-desc{text-align:left}
+  }
+  /* sm（<480） */
+  @media (max-width:479.98px){
+    .topbar{padding-top:var(--sp-4);padding-bottom:var(--sp-3)}
+    .brand-mark{width:2.5rem;height:2.5rem}
+    .brand-mark svg{width:2.5rem;height:2.5rem}
+    .workspace{padding-top:var(--sp-4);padding-bottom:var(--sp-5)}
+    .card{padding:var(--sp-4)}
+    .foldcard{padding:var(--sp-3) var(--sp-4)}
+    .step-head,.card-toggle{gap:.625rem}
+    .step-ico{width:2rem;height:2rem}
+    .step-ico svg{width:1.125rem;height:1.125rem}
+    .legend-card{padding:var(--sp-4)}
+    .legend li{grid-template-columns:.4375rem minmax(0,1fr)}
+    .lg-desc{grid-column:2}
+    .term-code{font-size:.8125rem;padding:var(--sp-4) .875rem 1.125rem calc(.875rem + 1.5em)}
+    .term-title{letter-spacing:.08em}
+    .page-foot{padding-top:var(--sp-3);padding-bottom:var(--sp-4)}
+  }
+  /* xl（≥1600）：留白再放开一档 */
+  @media (min-width:1600px){
+    .workspace{padding-top:var(--sp-6);gap:var(--sp-6)}
+  }
+  /* 触摸设备：所有可点控件 ≥44×44，输入类字号 16px 防 iOS 聚焦放大 */
+  @media (pointer:coarse){
+    .os-switch button,.reset-btn,.copy-btn{min-height:var(--touch);padding-inline:var(--sp-4)}
+    .slot-path,.out-input-wrap,.select,.text-input{min-height:var(--touch)}
+    .slot-body{min-height:var(--touch)}
+    .hw-vendor{min-height:var(--touch);padding-top:.625rem;padding-bottom:.75rem}
+    .card-toggle .chev{width:var(--touch);height:var(--touch)}
+    .select,.text-input,.slot-path input,.out-input-wrap input{font-size:1rem}
+    .switch{min-width:var(--touch);min-height:var(--touch);align-items:center;justify-content:center}
+    .range{height:var(--touch)}
+    .range::-webkit-slider-thumb{width:1.375rem;height:1.375rem;margin-top:-.5625rem}
+    .range::-moz-range-thumb{width:1.25rem;height:1.25rem}
+    .mini .range{height:var(--touch)}
+    .adv-item{padding-top:var(--sp-4);padding-bottom:var(--sp-4)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  }
+</style>
+</head>
+<body>
+<div class="bg-deco" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="currentColor" focusable="false">
+        <path fill-rule="evenodd" d="M100 0A100 100 0 1 0 100 200A100 100 0 1 0 100 0ZM99.48 183.34C100.91 182.32 101.4 180.85 102.32 179.39C103.88 176.9 105.8 174.32 108.84 173.63C113.52 172.57 118.38 173.32 123.12 173.65C131.42 174.22 139.89 175.07 148.17 173.83C152.7 173.16 160.31 170.58 159.41 164.68C158.86 161.1 153.31 160.25 150.44 160.63C144.27 161.45 138.45 163.78 132.65 165.92C129.95 166.92 127.3 167.9 124.47 168.43C122.56 168.79 120.68 169.02 118.82 168.3C115.93 167.18 114.93 163.48 115.58 160.71C115.76 159.92 116.19 159.14 116.53 158.4C117.32 156.68 119.02 155.01 120.43 153.79C124.01 150.7 128.22 148.06 132.93 147.17C139.25 145.96 145.86 146.55 152.26 146.56C159.05 146.58 165.93 145.97 172.42 143.94C173.67 143.55 174.86 142.97 176.06 142.44C180.97 140.29 186.12 136.77 186.73 130.99C186.88 129.51 186.7 127.79 186 126.45C184.48 123.55 180.79 122.92 177.83 123.64C177.04 123.83 176.25 124.2 175.48 124.48C172.37 125.59 169.66 127.88 167.06 129.83C162.58 133.17 158.3 136.86 153.3 139.44C149.4 141.46 142.5 143.15 140.72 137.52C140.23 135.98 140.66 134.43 141.1 132.96C142.24 129.14 144.73 125.64 147.61 122.88C151.48 119.17 155.61 115.75 160.15 112.87C167.2 108.4 174.42 104.27 180.57 98.52C183.65 95.65 186.86 92.44 188.39 88.45C189.33 86.03 189.58 83.53 187.96 81.31C187.31 80.42 186.54 79.74 185.67 79.08C181.86 76.16 177.45 78.22 174.64 81.39C171.52 84.9 169.41 89.03 167.45 93.25C166.05 96.26 165 99.49 163.23 102.31C161.47 105.1 159.38 108.11 155.77 108.28C155.06 108.31 154.31 108.28 153.68 107.93C151.8 106.89 151.28 104.72 151.13 102.72C150.84 98.7 151.63 94.89 152.95 91.13C156.08 82.22 163.35 74.6 169.5 67.62C172.03 64.75 174.89 61.64 176.22 58C176.46 57.32 176.54 56.6 176.74 55.91C177.09 54.62 177.3 53.37 177.12 52.03C176.39 46.56 171.85 42.15 166.38 45.31C165.45 45.85 164.72 46.66 164.07 47.5C160.95 51.45 160.51 57.61 159.57 62.42C159.21 64.25 158.95 66.24 158.15 67.95C156.33 71.87 153.18 74.14 149.14 71.33C145.34 68.69 144.11 63.2 143.94 58.87C143.82 55.61 143.58 52.05 144.28 48.85C145.62 42.78 148.08 37.03 148.9 30.84C149.56 25.93 147.87 20.61 142.18 20.26C141.36 20.21 140.49 20.29 139.69 20.5C135.57 21.6 133.67 26.22 133.43 30.07C133 37.07 134.19 43.83 135.38 50.7C135.54 51.65 135.87 52.55 136.03 53.49C136.63 56.91 137.7 60.21 138.56 63.55C142.02 76.99 147.47 92.71 145.66 106.73C145.57 107.43 145.3 108.12 145.15 108.81C144.19 113.38 142.74 117.76 140.7 121.98C138.36 126.84 135.15 132.97 130.51 136.02C129.8 136.48 129.13 136.93 128.29 137.11C125.12 137.8 122.87 135.25 122.73 132.22C122.67 130.93 123.12 129.59 123.4 128.35C123.93 125.97 125.16 123.57 126.2 121.38C128.64 116.23 131.36 110.59 131.53 104.78C131.65 100.47 129.41 95.71 124.49 95.89C123.46 95.92 122.69 96.22 121.76 96.61C115.85 99.11 116.34 107.68 116.44 112.95C116.47 114.39 116.52 115.82 116.66 117.25C117.38 124.76 118.35 131.49 117.4 139.04C117.25 140.21 117.23 141.44 116.95 142.59C115.27 149.5 112.98 154.14 109.39 160.24C106.64 164.91 102.94 169.88 97.67 171.84C96.88 172.13 96.04 172.22 95.21 172.23C88.27 172.28 88.29 163.39 89.53 158.61C91.06 152.77 94.81 147.93 98.12 143.02C101.08 138.64 103.56 134.12 105.76 129.33C107.31 125.96 108.72 119.2 105.03 116.68C100.7 113.72 95.95 118.53 94.17 122.31C92.54 125.76 91.72 129.57 90.89 133.26C89.97 137.33 89.07 141.43 88 145.47C87.49 147.41 86.72 151.39 85.36 152.83C84.9 153.31 84.41 153.4 83.82 153.6C81.65 152.75 80.49 150.74 79.39 148.75C76.97 144.35 75.45 139.49 75.1 134.48C74.82 130.49 74.96 126.24 76.34 122.43C79.51 113.7 85.77 108.71 93.16 103.58C101 98.15 109.21 93.28 116.81 87.51C121.36 84.07 129.6 77.3 126 70.81C122.61 64.7 116.22 66.04 111.71 69.94C107.35 73.69 104.77 79 101.71 83.79C98.5 88.82 95.06 93.65 90.98 98.02C88.69 100.47 85.75 102.79 82.54 103.85C80.66 104.47 78.71 104.4 77.3 102.83C75.74 101.11 75.68 98.58 75.74 96.38C75.88 91.77 78.05 84.78 80.14 80.66C82.13 76.72 84.13 72.83 87.03 69.44C93.09 62.37 100.93 57.1 108.67 52.04C113.69 48.77 118.81 45.83 123.02 41.48C125.18 39.25 127.24 36.29 127.53 33.12C127.62 32.18 127.53 31.2 127.2 30.3C125.13 24.75 119.61 25.64 115.76 28.8C108.28 34.94 105.69 44.89 99.5 52.11C97.71 54.2 93.28 58.49 90.25 56.97C89.24 56.47 88.75 55.47 88.31 54.5C86.89 51.33 88.06 47.46 89.23 44.4C91.39 38.73 94.53 33.49 96.86 27.88C97.9 25.39 98.98 22.74 99.27 20.04C99.71 16.03 99.17 11.06 94.95 9.23C94.05 8.84 93.15 8.65 92.17 8.64C87.86 8.6 84.79 12.18 83.3 15.86C82.58 17.64 82.35 19.55 82.02 21.42C80.2 31.71 82.44 42.77 81.42 53.29C80.93 58.32 77.72 63.94 72.39 64.92C67.7 65.79 63.98 60.74 63.18 56.67C63.02 55.85 62.71 55.07 62.57 54.24C61.84 49.78 62.22 45.12 62.5 40.64C62.74 36.9 63.11 33.68 62.59 29.92C62.5 29.22 62.48 28.49 62.25 27.81C61.42 25.36 60.03 22.95 57.86 21.46C53.64 18.57 48.89 21.58 47.42 25.9C45.57 31.29 47.74 38.61 49.6 43.75C52.23 50.99 55.9 57.96 59.56 64.72C62.45 70.05 64.82 75.64 67.28 81.19C69.09 85.27 70.46 90.64 70.03 95.12C69.86 96.91 69.14 99.52 67.15 100.1C65.26 100.65 63.34 99.65 61.91 98.47C59.23 96.24 57.14 93.51 55.31 90.54C50.54 82.82 47.33 74.27 42.98 66.32C41.26 63.18 39.6 60.02 37.39 57.18C34.1 52.93 28.75 48.27 23.19 51.94C19.28 54.52 18.86 59.86 20.56 63.86C20.92 64.73 21.5 65.52 22 66.31C23.76 69.1 26.65 71.18 29.12 73.28C34.84 78.14 41.17 82.26 46.7 87.34C49.53 89.94 55.35 95.47 52.01 99.54C49.5 102.6 43.99 100.3 41.11 98.85C36.11 96.34 31.27 93.48 26.2 91.12C23.18 89.71 20.2 88.16 16.86 87.62C12.88 86.98 7.39 87.96 6.09 92.47C5.63 94.04 5.8 95.91 6.5 97.36C8.59 101.69 13.07 103.4 17.5 104.38C20.49 105.04 25.38 104.85 28.6 105.04C35.71 105.45 42.99 105.89 49.87 107.84C53.06 108.74 56.34 109.73 59.13 111.59C61 112.84 62.82 114.22 64.15 116.09C67.01 120.13 67.97 127.07 65.04 131.33C62.12 135.56 56.72 135.25 52.29 134.39C48.41 133.64 45.11 131.19 41.85 129.1C36.5 125.69 31.6 121.84 26.12 118.57C21.81 116 12.96 115.84 11.44 121.85C10.76 124.53 12.18 127.4 13.8 129.45C16.93 133.37 23.35 135.89 28.18 136.84C34.98 138.16 41.79 139.28 48.64 140.35C53.77 141.16 59.1 142 63.85 144.23C68.54 146.43 73.14 151.34 76.1 155.53C77.74 157.85 79.4 160.26 80.39 162.95C81.21 165.18 82.34 169.09 80.92 171.27C78.71 174.64 73.19 172.43 70.45 170.96C66.26 168.71 62.73 165.32 59.44 161.93C56.35 158.75 53.47 155.41 49.43 153.4C45.19 151.29 39.62 151.36 38.71 157.08C38.45 158.73 39.3 160.77 40.15 162.14C42.15 165.31 46.88 168.84 50.13 170.69C58.67 175.57 68.67 175.91 78.02 178.04C78.84 178.23 79.68 178.25 80.5 178.45C84.09 179.3 87.73 180.04 91.28 181.03C93.87 181.75 96.86 183.16 99.48 183.34Z"/>
+      </svg>
+    </div>
+    <div>
+      <h1>ExGriller</h1>
+      <p class="kicker">FFmpeg Command Generater</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <div class="os-switch" role="group" aria-label="终端平台">
+      <button type="button" data-os="win" aria-pressed="true">Windows</button>
+      <button type="button" data-os="unix" aria-pressed="false">macOS / Linux</button>
+    </div>
+    <button type="button" class="reset-btn" id="resetBtn" title="恢复默认设置">
+      <svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 14c3.3137 0 6-2.6863 6-6s-2.6863-6-6-6c-1.777 0-3.3736.7725-4.4722 2H5.5a.5.5 0 0 1 0 1H2V1.5a.5.5 0 0 1 1 0v1.601C4.2705 1.8045 6.0413 1 8 1c3.866 0 7 3.134 7 7s-3.134 7-7 7-7-3.134-7-7h1c0 3.3137 2.6863 6 6 6"/></svg>
+      重置
+    </button>
+  </div>
+</header>
+
+<main class="workspace">
+  <section class="config" aria-label="参数设置">
+
+    <!-- 01 assets -->
+    <section class="card foldcard" aria-labelledby="h-step1">
+      <button type="button" class="card-toggle" id="assetToggle" aria-expanded="true" aria-controls="assetFold">
+        <span class="step-ico" aria-hidden="true">
+          <svg class="ico-lined" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M1 5c0-1.1046.8954-2 2-2h4.5a1.5 1.5 0 0 1 .9.3l3.2 2.4c.2596.1947.5754.3.9.3h9c.8284 0 1.5.6716 1.5 1.5V19c0 1.1046-.8954 2-2 2H3c-1.1046 0-2-.8954-2-2zm21 2.5V19c0 .5523-.4477 1-1 1H3c-.5523 0-1-.4477-1-1V5c0-.5523.4477-1 1-1h4.5a.5.5 0 0 1 .3.1L11 6.5a2.5 2.5 0 0 0 1.5.5h9a.5.5 0 0 1 .5.5" clip-rule="evenodd"/><path d="M21.9999 5v.05a2.5 2.5 0 0 0-.5-.05h-.5a.5.5 0 0 0-.5-.5h-8.8333l-1.3333-1h10.1666c.8285 0 1.5.6716 1.5 1.5"/></svg>
+          <svg class="ico-filled" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3c-1.1046 0-2 .8954-2 2v14c0 1.1046.8954 2 2 2h18c1.1046 0 2-.8954 2-2V7.5c0-.7637-.5707-1.3941-1.309-1.488A1.5 1.5 0 0 0 21.5 6h-9a1.5 1.5 0 0 1-.9-.3L8.4 3.3a1.5 1.5 0 0 0-.9-.3z"/><path d="M21.9999 5v.05a2.5 2.5 0 0 0-.5-.05h-9a.5.5 0 0 1-.3-.1l-1.8667-1.4h10.1667c.8285 0 1.5.6716 1.5 1.5"/></svg>
+        </span>
+        <span class="step-titles">
+          <span class="card-h" id="h-step1">素材选择</span>
+          <span class="card-p">生肉视频与字幕文件</span>
+        </span>
+        <span class="chev" aria-hidden="true">
+          <svg class="ico ch-lined" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.1465 4.6465a.5.5 0 0 1 .707 0L8 10.7929l6.1464-6.1464a.5001.5001 0 0 1 .7072.707L8 12.2072 1.1465 5.3536a.5.5 0 0 1 0-.7072"/></svg>
+          <svg class="ico ch-filled" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.9697 4.4697a.75.75 0 0 1 1.0606 0L8 10.4393l5.9697-5.9696a.75.75 0 0 1 1.0606 1.0607L8 12.5606.9697 5.5303a.75.75 0 0 1 0-1.0606"/></svg>
+        </span>
+      </button>
+      <div class="fold open" id="assetFold">
+        <div class="fold-inner" id="assetInner">
+          <div class="fold-body">
+      <div class="drop-grid">
+        <div class="drop-slot" id="videoSlot" data-kind="video">
+          <div class="slot-head">
+            <span class="slot-kind">生肉视频</span>
+            <span class="slot-badge" data-badge>示例素材</span>
+          </div>
+          <input type="file" id="videoFile" class="sr-only" tabindex="-1" aria-hidden="true"
+                 accept="video/*,.mp4,.mkv,.mov,.m4v,.webm,.avi,.ts,.flv,.wmv">
+          <button type="button" class="slot-body" id="videoPick" aria-label="选择生肉视频文件">
+            <span class="file-glyph video" aria-hidden="true">
+              <svg class="glyph-lined" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M8 15.7656V8.2345c0-.7704.8344-1.2514 1.501-.8655l6.5042 3.7656c.6653.3851.6653 1.3457 0 1.7308L9.501 16.631C8.8344 17.0169 8 16.5359 8 15.7656m1 0V8.2345L15.5041 12z" clip-rule="evenodd"/><path fill-rule="evenodd" d="M1 4.5C1 3.6716 1.6716 3 2.5 3h19c.8284 0 1.5.6716 1.5 1.5v15c0 .8284-.6716 1.5-1.5 1.5h-19c-.8284 0-1.5-.6716-1.5-1.5zM2.5 4h19a.5.5 0 0 1 .5.5v15a.5.5 0 0 1-.5.5h-19a.5.5 0 0 1-.5-.5v-15a.5.5 0 0 1 .5-.5" clip-rule="evenodd"/></svg>
+              <svg class="glyph-filled" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2.5 3C1.6716 3 1 3.6716 1 4.5v15c0 .8284.6716 1.5 1.5 1.5h19c.8284 0 1.5-.6716 1.5-1.5v-15c0-.8284-.6716-1.5-1.5-1.5zM8 15.7656V8.2345c0-.7704.8344-1.2514 1.501-.8655l6.5042 3.7656c.6653.3852.6653 1.3457 0 1.7308L9.501 16.631C8.8344 17.017 8 16.5359 8 15.7656" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="file-meta">
+              <strong class="file-name">VideoName.mp4</strong>
+              <small>输入文件名或拖动至此</small>
+            </span>
+          </button>
+          <div class="slot-path">
+            <svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9.4142 3.0506 6.5858 5.879c-.9763.9763-.9763 2.5592 0 3.5356.398.398.8967.6337 1.414.7072l-.8223.8224a3.49 3.49 0 0 1-1.2988-.8225c-1.3669-1.3669-1.3669-3.583 0-4.9498L8.707 2.3435c1.3668-1.3669 3.5829-1.3668 4.9498 0s1.3668 3.5829 0 4.9497l-1.5354 1.5354a4.53 4.53 0 0 0-.0611-1.353l.8894-.8895c.9763-.9763.9763-2.5592 0-3.5355-.9764-.9763-2.5593-.9763-3.5356 0"/><path d="m2.3432 8.707 1.5353-1.5353a4.53 4.53 0 0 0 .0612 1.3531l-.8894.8894c-.9763.9763-.9763 2.5592 0 3.5355s2.5592.9763 3.5355 0l2.8284-2.8284c.9763-.9763.9763-2.5592 0-3.5355a2.49 2.49 0 0 0-1.414-.7073l.8223-.8224c.4742.1688.9193.443 1.2988.8225 1.3669 1.3669 1.3669 3.583 0 4.9498l-2.8284 2.8284c-1.3668 1.3669-3.5829 1.3669-4.9497 0s-1.3669-3.5829 0-4.9497"/></svg>
+            <input type="text" id="videoPath" class="path-input" value="VideoName.mp4" spellcheck="false" autocomplete="off" placeholder="文件路径（可填完整路径）" aria-label="生肉视频路径" title="默认只用文件名，可改成完整路径或相对路径">
+          </div>
+        </div>
+
+        <div class="drop-slot" id="subSlot" data-kind="sub">
+          <div class="slot-head">
+            <span class="slot-kind">字幕文件</span>
+            <span class="slot-badge" data-badge>示例素材</span>
+          </div>
+          <input type="file" id="subFile" class="sr-only" tabindex="-1" aria-hidden="true"
+                 accept=".srt,.ass,.ssa,.vtt,text/plain">
+          <button type="button" class="slot-body" id="subPick" aria-label="选择字幕文件">
+            <span class="file-glyph sub" aria-hidden="true">
+              <svg class="glyph-lined" viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 13a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1zM4.5 16a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1z"/><path fill-rule="evenodd" d="M2 4c-.5523 0-1 .4477-1 1v14c0 .5523.4477 1 1 1h20c.5523 0 1-.4477 1-1V5c0-.5523-.4477-1-1-1zm20 1H2v14h20z" clip-rule="evenodd"/><path d="M13.5 13a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1zM4.5 13a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1zM15.5 15.947a.5.5 0 0 0 0 1h4a.5.5 0 1 0 0-1z"/></svg>
+              <svg class="glyph-filled" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M22 4c.5523 0 1 .4477 1 1v14c0 .5523-.4477 1-1 1H2c-.5523 0-1-.4477-1-1V5c0-.5523.4477-1 1-1zM4.5 16a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm11-.0527a.5001.5001 0 0 0 0 1h4a.5.5 0 0 0 0-1zM4.5 13a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1zm3 0a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1zm6 0a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1z" clip-rule="evenodd"/></svg>
+            </span>
+            <span class="file-meta">
+              <strong class="file-name">SubtitleName.srt</strong>
+              <small>输入文件名或拖动至此</small>
+            </span>
+          </button>
+          <div class="slot-path">
+            <svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9.4142 3.0506 6.5858 5.879c-.9763.9763-.9763 2.5592 0 3.5356.398.398.8967.6337 1.414.7072l-.8223.8224a3.49 3.49 0 0 1-1.2988-.8225c-1.3669-1.3669-1.3669-3.583 0-4.9498L8.707 2.3435c1.3668-1.3669 3.5829-1.3668 4.9498 0s1.3668 3.5829 0 4.9497l-1.5354 1.5354a4.53 4.53 0 0 0-.0611-1.353l.8894-.8895c.9763-.9763.9763-2.5592 0-3.5355-.9764-.9763-2.5593-.9763-3.5356 0"/><path d="m2.3432 8.707 1.5353-1.5353a4.53 4.53 0 0 0 .0612 1.3531l-.8894.8894c-.9763.9763-.9763 2.5592 0 3.5355s2.5592.9763 3.5355 0l2.8284-2.8284c.9763-.9763.9763-2.5592 0-3.5355a2.49 2.49 0 0 0-1.414-.7073l.8223-.8224c.4742.1688.9193.443 1.2988.8225 1.3669 1.3669 1.3669 3.583 0 4.9498l-2.8284 2.8284c-1.3668 1.3669-3.5829 1.3669-4.9497 0s-1.3669-3.5829 0-4.9497"/></svg>
+            <input type="text" id="subPath" class="path-input" value="SubtitleName.srt" spellcheck="false" autocomplete="off" placeholder="文件路径（可填完整路径）" aria-label="字幕文件路径" title="默认只用文件名，可改成完整路径或相对路径">
+          </div>
+        </div>
+      </div>
+
+      <div class="out-row">
+        <label for="outInput">
+          <svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 8a.5.5 0 0 0 .5.5h11.7929l-2.6465 2.6464a.5.5 0 0 0 0 .7072.5.5 0 0 0 .7072 0L15.2071 8l-3.8535-3.8535a.5001.5001 0 0 0-.7072.707L13.2929 7.5H1.5A.5.5 0 0 0 1 8"/></svg>
+          输出文件
+        </label>
+        <div class="out-input-wrap">
+          <input type="text" id="outInput" spellcheck="false" autocomplete="off" placeholder="留空则自动命名" aria-label="输出文件名" title="自动在生肉文件名后加 _rip；可直接改写">
+        </div>
+      </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 encoder & quality -->
+    <section class="card foldcard" aria-labelledby="h-step2">
+      <button type="button" class="card-toggle" id="encToggle" aria-expanded="true" aria-controls="encFold">
+        <span class="step-ico" aria-hidden="true">
+          <svg class="ico-lined" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M17.5 8.9999c1.3807 0 2.5-1.1193 2.5-2.5s-1.1193-2.5-2.5-2.5-2.5 1.1193-2.5 2.5 1.1193 2.5 2.5 2.5m1.5-2.5c0 .8284-.6716 1.5-1.5 1.5s-1.5-.6716-1.5-1.5.6716-1.5 1.5-1.5 1.5.6716 1.5 1.5" clip-rule="evenodd"/><path fill-rule="evenodd" d="M13.512 2.712a.244.244 0 0 1 .204-.073l1.299.141a.26.26 0 0 0 .177-.047 4 4 0 0 1 .239-.156.26.26 0 0 0 .103-.116l.516-1.169a.244.244 0 0 1 .166-.14A5.5 5.5 0 0 1 17.5 1a5.5 5.5 0 0 1 1.285.151.244.244 0 0 1 .166.14l.516 1.169a.26.26 0 0 0 .103.116q.123.074.239.157a.26.26 0 0 0 .177.047l1.299-.141a.244.244 0 0 1 .204.073 5.494 5.494 0 0 1 1.287 2.227.244.244 0 0 1-.038.213l-.879 1.201a.25.25 0 0 0 0 .295l.879 1.201a.244.244 0 0 1 .038.213 5.495 5.495 0 0 1-1.287 2.227.244.244 0 0 1-.203.073l-1.478-.161a.25.25 0 0 0-.256.148l-.6 1.361a.244.244 0 0 1-.165.14A5.52 5.52 0 0 1 17.5 12c-.443 0-.873-.052-1.285-.151a.244.244 0 0 1-.165-.14l-.6-1.361a.25.25 0 0 0-.256-.148l-1.477.161a.244.244 0 0 1-.203-.073 5.494 5.494 0 0 1-1.287-2.226.244.244 0 0 1 .038-.213l.879-1.2a.25.25 0 0 0 0-.295l-.879-1.2a.244.244 0 0 1-.038-.213 5.494 5.494 0 0 1 1.288-2.226m-.211 2.165c.169-.437.405-.842.696-1.202l.909.099c.318.035.623-.055.863-.225a3 3 0 0 1 .179-.118 1.26 1.26 0 0 0 .5-.568l.357-.81C17.032 2.018 17.263 2 17.5 2s.468.018.694.053l.357.811c.108.246.288.44.5.568q.092.056.179.118c.24.17.545.26.863.225l.909-.099c.29.36.526.764.695 1.202l-.647.885a1.25 1.25 0 0 0 0 1.477l.648.885a4.5 4.5 0 0 1-.695 1.202l-1.088-.118a1.25 1.25 0 0 0-1.279.738l-.442 1.002A4.54 4.54 0 0 1 17.5 11a4.54 4.54 0 0 1-.694-.053l-.442-1.002a1.25 1.25 0 0 0-1.279-.738l-1.088.118a4.5 4.5 0 0 1-.695-1.202l.648-.884a1.25 1.25 0 0 0 0-1.477zM7.568 18.877c1.867.5 3.786-.608 4.287-2.475s-.608-3.786-2.475-4.287-3.786.608-4.287 2.475.608 3.786 2.475 4.287m3.321-2.734c-.357 1.334-1.728 2.125-3.062 1.768-1.334-.357-2.125-1.728-1.768-3.062s1.728-2.125 3.062-1.768c1.334.357 2.125 1.728 1.768 3.062" clip-rule="evenodd"/><path fill-rule="evenodd" d="M5.3758 8.6655a.245.245 0 0 1 .2207.0098l1.6255.9027a.202.202 0 0 0 .136.0215.202.202 0 0 0 .1185-.0697l1.1844-1.4354a.245.245 0 0 1 .2019-.0897 7.53 7.53 0 0 1 1.5519.247 7.53 7.53 0 0 1 1.4676.562.245.245 0 0 1 .1299.1787l.3081 1.8353a.203.203 0 0 0 .0678.1196.203.203 0 0 0 .1286.0494l1.8589.031a.246.246 0 0 1 .196.1018 7.53 7.53 0 0 1 1.2519 2.8653.246.246 0 0 1-.0587.213l-1.2429 1.3852a.202.202 0 0 0-.0512.1274.202.202 0 0 0 .0415.1314l1.2002 1.5576a.032.032 0 0 1 .0056.0279c-.2919 1.0893-.8091 2.0581-1.4882 2.8695a.245.245 0 0 1-.2028.0866l-1.861-.1082a.198.198 0 0 0-.1293.0388.198.198 0 0 0-.0753.1122l-.4447 1.8085a.245.245 0 0 1-.1425.1682 7.47 7.47 0 0 1-3.0728.583.246.246 0 0 1-.1942-.1045l-1.076-1.523a.198.198 0 0 0-.1105-.0766.198.198 0 0 0-.1342.0111l-1.6933.7809a.246.246 0 0 1-.2204-.0066 7.47 7.47 0 0 1-2.3696-2.0412.245.245 0 0 1-.0393-.217l.5192-1.7887a.198.198 0 0 0-.0091-.1347.198.198 0 0 0-.0925-.0982l-1.666-.8368a.245.245 0 0 1-.1323-.1764c-.1824-1.0423-.146-2.1399.146-3.2292a.032.032 0 0 1 .0187-.0213l1.8185-.749a.202.202 0 0 0 .1015-.0929.202.202 0 0 0 .0193-.1358l-.3838-1.8213a.245.245 0 0 1 .0557-.2137 7.53 7.53 0 0 1 2.5167-1.8555m-1.513 2.2472A6.53 6.53 0 0 1 5.454 9.74l1.2825.7122c.2513.1396.538.181.808.1297a1.202 1.202 0 0 0 .7033-.4156l.9344-1.1325a6.56 6.56 0 0 1 .9737.1838c.325.0871.6371.1971.9352.3277l.2429 1.4479c.0476.2832.1937.5327.4013.7116.2083.1795.4773.287.7647.2918l1.4667.0244a6.53 6.53 0 0 1 .7916 1.8112l-.9807 1.0929a1.202 1.202 0 0 0-.3061.757 1.202 1.202 0 0 0 .2486.78l.8955 1.1622a6.46 6.46 0 0 1-.9218 1.7481l-1.4697-.0856a1.2 1.2 0 0 0-.7807.2322 1.2 1.2 0 0 0-.4531.6785l-.3511 1.428a6.47 6.47 0 0 1-1.9414.3688l-.8498-1.2029a1.197 1.197 0 0 0-.6685-.4655 1.198 1.198 0 0 0-.8118.0689l-1.3374.6168a6.47 6.47 0 0 1-1.4969-1.29l.41-1.4125a1.2 1.2 0 0 0-.0531-.814 1.2 1.2 0 0 0-.56-.5913l-1.3157-.6609a6.46 6.46 0 0 1 .0757-1.9747l1.3569-.5588a1.203 1.203 0 0 0 .6052-.5511 1.202 1.202 0 0 0 .1133-.8085z" clip-rule="evenodd"/></svg>
+          <svg class="ico-filled" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M13.7157 2.6389a.244.244 0 0 0-.2035.0733 5.494 5.494 0 0 0-1.2875 2.2266.244.244 0 0 0 .0383.2129l.8788 1.2005a.25.25 0 0 1 0 .2954l-.8789 1.2006a.244.244 0 0 0-.0382.2128 5.49 5.49 0 0 0 1.2873 2.2266.244.244 0 0 0 .2035.0733l1.4775-.1606a.25.25 0 0 1 .2558.1477l.6003 1.3613a.244.244 0 0 0 .1655.1397c.4123.0987.8428.151 1.2854.151s.873-.0523 1.2853-.151a.243.243 0 0 0 .1655-.1396l.6003-1.3614a.25.25 0 0 1 .2558-.1477l1.4776.1607a.244.244 0 0 0 .2035-.0734 5.495 5.495 0 0 0 1.2873-2.2265.244.244 0 0 0-.0383-.2128l-.8789-1.2007a.25.25 0 0 1 0-.2954l.8789-1.2006a.244.244 0 0 0 .0382-.213 5.494 5.494 0 0 0-1.2874-2.2264.244.244 0 0 0-.2035-.0734l-1.2986.1413a.26.26 0 0 1-.1771-.0472 4 4 0 0 0-.2389-.1566.26.26 0 0 1-.1032-.1163l-.5156-1.1693a.244.244 0 0 0-.1655-.1397A5.5 5.5 0 0 0 17.5 1c-.4427 0-.8731.0523-1.2855.151a.244.244 0 0 0-.1655.1397L15.5333 2.46a.26.26 0 0 1-.1032.1163 4 4 0 0 0-.2387.1565.26.26 0 0 1-.1771.0472zM17.5 8.4999c1.1046 0 2-.8954 2-2s-.8954-2-2-2-2 .8954-2 2 .8954 2 2 2" clip-rule="evenodd"/><path fill-rule="evenodd" d="M5.5964 8.6753a.245.245 0 0 0-.2206-.0098A7.53 7.53 0 0 0 2.859 10.521a.245.245 0 0 0-.0557.2137l.3839 1.8213a.202.202 0 0 1-.0194.1358.202.202 0 0 1-.1015.0929l-1.8184.749a.032.032 0 0 0-.0188.0213c-.2919 1.0893-.3283 2.1869-.146 3.2292a.245.245 0 0 0 .1323.1764l1.666.8368a.198.198 0 0 1 .0925.0982.198.198 0 0 1 .0092.1347l-.5192 1.7887a.245.245 0 0 0 .0393.217 7.47 7.47 0 0 0 2.3696 2.0412.246.246 0 0 0 .2204.0066l1.6933-.7809a.198.198 0 0 1 .1342-.0111.198.198 0 0 1 .1105.0766l1.076 1.523a.246.246 0 0 0 .1942.1045 7.47 7.47 0 0 0 3.0727-.583.245.245 0 0 0 .1426-.1682l.4446-1.8085a.198.198 0 0 1 .0754-.1122.198.198 0 0 1 .1293-.0388l1.861.1082a.245.245 0 0 0 .2028-.0866c.679-.8114 1.1963-1.7802 1.4882-2.8695a.032.032 0 0 0-.0056-.0279l-1.2002-1.5576a.202.202 0 0 1-.0415-.1314.2.2 0 0 1 .0512-.1274l1.2429-1.3852a.245.245 0 0 0 .0586-.213 7.53 7.53 0 0 0-1.2518-2.8653.246.246 0 0 0-.196-.1018l-1.859-.031a.202.202 0 0 1-.1285-.0494.203.203 0 0 1-.0679-.1196l-.308-1.8353a.245.245 0 0 0-.13-.1786 7.53 7.53 0 0 0-1.4675-.5621 7.53 7.53 0 0 0-1.552-.247.245.245 0 0 0-.2018.0897L7.4764 9.5298a.202.202 0 0 1-.1185.0697.202.202 0 0 1-.136-.0215zm2.1654 9.4772c1.467.3931 2.9749-.4775 3.368-1.9445s-.4775-2.975-1.9445-3.3681-2.975.4775-3.368 1.9446c-.3932 1.467.4774 2.9749 1.9445 3.368" clip-rule="evenodd"/></svg>
+        </span>
+        <span class="step-titles">
+          <span class="card-h" id="h-step2">编码与质量</span>
+          <span class="card-p">编码器选择与画质选项</span>
+        </span>
+        <span class="chev" aria-hidden="true">
+          <svg class="ico ch-lined" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.1465 4.6465a.5.5 0 0 1 .707 0L8 10.7929l6.1464-6.1464a.5001.5001 0 0 1 .7072.707L8 12.2072 1.1465 5.3536a.5.5 0 0 1 0-.7072"/></svg>
+          <svg class="ico ch-filled" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.9697 4.4697a.75.75 0 0 1 1.0606 0L8 10.4393l5.9697-5.9696a.75.75 0 0 1 1.0606 1.0607L8 12.5606.9697 5.5303a.75.75 0 0 1 0-1.0606"/></svg>
+        </span>
+      </button>
+      <div class="fold open" id="encFold">
+        <div class="fold-inner" id="encInner">
+          <div class="fold-body">
+      <!-- 软件编码：四张码率卡片，由脚本按 ENCODERS 生成 -->
+      <div class="enc-group">
+        <div class="enc-group-head">
+          <span class="enc-group-title">软件编码</span>
+          <span class="enc-group-note">CPU 运算</span>
+        </div>
+        <div class="enc-grid" id="swGrid" role="radiogroup" aria-label="软件编码器"></div>
+      </div>
+
+      <!-- 硬件编码：与软件编码同款卡片，按厂商分页，缺的编码器保留位置并禁用 -->
+      <div class="enc-group hw">
+        <div class="enc-group-head">
+          <span class="enc-group-title">硬件编码</span>
+          <span class="enc-group-note">显卡编码单元运算</span>
+        </div>
+        <div class="hw-bar">
+          <div class="hw-vendors" id="hwVendors" role="group" aria-label="硬件编码厂商">
+            <button type="button" class="hw-vendor" data-vendor="nvenc" aria-pressed="true">NVIDIA NVENC</button>
+            <button type="button" class="hw-vendor" data-vendor="qsv" aria-pressed="false">Intel QSV</button>
+            <button type="button" class="hw-vendor" data-vendor="amf" aria-pressed="false">AMD AMF</button>
+          </div>
+          <span class="hw-hint" id="hwHint"></span>
+        </div>
+        <div class="hw-panels" id="hwPanels" role="radiogroup" aria-label="硬件编码器">
+          <div class="enc-grid hw-panel" data-vendor="nvenc"></div>
+          <div class="enc-grid hw-panel" data-vendor="qsv" hidden></div>
+          <div class="enc-grid hw-panel" data-vendor="amf" hidden></div>
+        </div>
+      </div>
+
+      <div class="quality">
+        <div class="q-head">
+          <span class="q-title">质量 <span class="q-code" id="qCode">CRF</span></span>
+          <span class="q-badge"><b id="qValue">20</b><i id="qWord">高画质</i></span>
+        </div>
+        <input type="range" class="range" id="qSlider" min="14" max="30" step="1" value="20" aria-label="质量数值，越小画质越高">
+        <div class="q-scale"><span>← 画质优先 · 文件更大</span><span>体积优先 · 文件更小 →</span></div>
+        <div class="q-row">
+          <label class="field">
+            <span class="field-label">编码速度</span>
+            <select class="select" id="presetSelect"></select>
+          </label>
+          <label class="field">
+            <span class="field-label">音频处理</span>
+            <select class="select" id="audioSelect">
+              <option value="copy">复制原音频</option>
+              <option value="aac">转为 AAC · 192 kbps</option>
+            </select>
+          </label>
+        </div>
+      </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 subtitle style -->
+    <section class="card foldcard">
+      <button type="button" class="card-toggle" id="styleToggle" aria-expanded="false" aria-controls="styleFold">
+        <span class="step-ico" aria-hidden="true">
+          <svg class="ico-lined" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 7.5c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2m0-1c.552 0 1-.448 1-1s-.448-1-1-1-1 .448-1 1 .448 1 1 1M15.897 9.75c.552.957 1.776 1.284 2.732.732s1.284-1.775.732-2.732-1.775-1.284-2.732-.732-1.284 1.775-.732 2.732m.866-.5c.276.478.888.642 1.366.366.478-.276.642-.888.366-1.366s-.888-.642-1.366-.366-.642.888-.366 1.366M7.371 7.018c.957.552 1.284 1.775.732 2.732s-1.775 1.284-2.732.732S4.086 8.707 4.639 7.75s1.776-1.284 2.732-.732m-.5.866c.478.276.642.888.366 1.366-.276.478-.888.642-1.366.366s-.642-.888-.366-1.366.888-.642 1.366-.366M19.361 16.25c.552-.957.225-2.18-.732-2.732s-2.18-.225-2.732.732-.224 2.18.732 2.732 2.18.225 2.732-.732m-.866-.5c.276-.478.112-1.09-.366-1.366s-1.09-.112-1.366.366-.112 1.09.366 1.366c.478.276 1.09.112 1.366-.366" clip-rule="evenodd"/><path fill-rule="evenodd" d="M11.5 16.5a1.995 1.995 0 0 1-.6771 1.5l-.1498.1499C8.8675 19.9554 9.4466 23 12 23c6.0751 0 11-4.9249 11-11S18.0751 1 12 1 1 5.9249 1 12c0 1.4766 1.3304 2.5 2.807 2.5H9.5c1.1046 0 2 .8954 2 2M22 12c0 5.5228-4.4772 10-10 10-.7872 0-1.1895-.4174-1.326-.9827-.1517-.6281.0348-1.489.7062-2.1603l.13-.1301c.6064-.5477.9898-1.3431.9898-2.2269 0-1.6569-1.3431-3-3-3H3.807C2.726 13.5 2 12.7797 2 12 2 6.4772 6.4772 2 12 2s10 4.4772 10 10" clip-rule="evenodd"/></svg>
+          <svg class="ico-filled" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M23 12c0 6.0751-4.9249 11-11 11-2.5534 0-3.1325-3.0446-1.3269-4.8501L10.8229 18a1.995 1.995 0 0 0 .6771-1.5c0-1.1046-.8954-2-2-2H3.807C2.3304 14.5 1 13.4766 1 12 1 5.9249 5.9249 1 12 1s11 4.9249 11 11m-9-6.5c0 1.1046-.8955 2-2 2s-2-.8954-2-2 .8954-2 2-2 2 .8954 2 2m4.6291 4.982c-.9566.5523-2.1797.2246-2.732-.732s-.2246-2.1798.732-2.732 2.1798-.2246 2.7321.732.2245 2.1798-.7321 2.732M8.1029 9.75c.5523-.9566.2245-2.1798-.732-2.732-.9567-.5523-2.1798-.2246-2.7321.732s-.2246 2.1798.732 2.7321 2.1798.2245 2.732-.7321m10.5262 3.768c.9566.5522 1.2844 1.7754.7321 2.732s-1.7755 1.2843-2.7321.7321-1.2843-1.7755-.732-2.7321 1.7754-1.2843 2.732-.732" clip-rule="evenodd"/></svg>
+        </span>
+        <span class="step-titles">
+          <span class="card-h">字幕外观</span>
+          <span class="card-p" id="styleSummary">微软雅黑 · 24 号 · 纯白 · 描边 2</span>
+        </span>
+        <span class="chev" aria-hidden="true">
+          <svg class="ico ch-lined" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.1465 4.6465a.5.5 0 0 1 .707 0L8 10.7929l6.1464-6.1464a.5001.5001 0 0 1 .7072.707L8 12.2072 1.1465 5.3536a.5.5 0 0 1 0-.7072"/></svg>
+          <svg class="ico ch-filled" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.9697 4.4697a.75.75 0 0 1 1.0606 0L8 10.4393l5.9697-5.9696a.75.75 0 0 1 1.0606 1.0607L8 12.5606.9697 5.5303a.75.75 0 0 1 0-1.0606"/></svg>
+        </span>
+      </button>
+      <div class="fold" id="styleFold">
+        <div class="fold-inner" id="styleInner" inert>
+          <div class="fold-body style-body" id="styleBody">
+            <div class="style-top">
+              <div>
+                <strong>覆盖原字幕样式</strong>
+                <small>用下方参数替换字幕文件自带的字体与配色</small>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="customStyleToggle">
+                <span class="switch-track"></span>
+                <span class="sr-only">覆盖原字幕样式</span>
+              </label>
+            </div>
+            <p class="style-tip" id="styleTip" hidden>当前是 ASS / SSA 字幕，文件自带完整样式。关闭上面的开关即可保留原始排版。</p>
+
+            <div class="style-preview">
+              <div class="preview-scene">
+                <span class="preview-tag" id="previewTag">STYLE PREVIEW</span>
+                <span class="preview-line" id="previewLine">长风万里送秋雁，对此可以酣高楼。</span>
+              </div>
+            </div>
+
+            <div class="style-fields" id="styleFields">
+              <div class="sf-row one">
+                <label class="field">
+                  <span class="field-label">字体</span>
+                  <input type="text" class="text-input" id="fontInput" list="fontList" value="Microsoft YaHei" spellcheck="false" autocomplete="off" placeholder="字体名称，如 Microsoft YaHei">
+                </label>
+                <div class="field">
+                  <span class="field-label">字幕颜色</span>
+                  <div class="swatches" id="swatches" role="group" aria-label="字幕颜色"></div>
+                </div>
+              </div>
+              <div class="sf-row two">
+                <label class="mini">
+                  <span class="mini-head"><span>字号</span><output id="fontSizeOut">24</output></span>
+                  <input type="range" class="range" id="fontSizeSlider" min="16" max="48" step="1" value="24">
+                </label>
+                <label class="mini">
+                  <span class="mini-head"><span>描边宽度</span><output id="outlineOut">2</output></span>
+                  <input type="range" class="range" id="outlineSlider" min="0" max="4" step="1" value="2">
+                </label>
+                <label class="mini">
+                  <span class="mini-head"><span>底部边距</span><output id="marginOut">24</output></span>
+                  <input type="range" class="range" id="marginSlider" min="10" max="60" step="1" value="24">
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 advanced -->
+    <section class="card foldcard">
+      <button type="button" class="card-toggle" id="advToggle" aria-expanded="false" aria-controls="advFold">
+        <span class="step-ico" aria-hidden="true">
+          <svg class="ico-lined" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M4.3142 9.4695c.9295.9295 2.202 1.3067 3.4133 1.1289.6017-.0884 1.3067.0555 1.8249.5737l8.9039 8.904c.3905.3905 1.0237.3905 1.4142 0l.7071-.7071c.3906-.3906.3906-1.0237 0-1.4142l-8.9039-8.904c-.5182-.5182-.6621-1.2231-.5738-1.8249.1778-1.2112-.1993-2.4837-1.1289-3.4133C8.9252 2.7667 7.443 2.42 6.1067 2.7766l2.3037 2.3037c.781.781.781 2.0474 0 2.8284s-2.0474.781-2.8284 0L3.2782 5.605c-.3568 1.3363-.01 2.8186 1.036 3.8645m3.5586 2.1183c-1.5106.2217-3.1032-.2487-4.2657-1.4112-1.4064-1.4064-1.7998-3.4422-1.1803-5.2008.2101-.5962.962-.6745 1.409-.2274L6.289 7.2016c.3905.3906 1.0237.3906 1.4142 0s.3905-1.0236 0-1.4142L5.25 3.3342c-.447-.447-.3688-1.199.2275-1.409 1.7585-.6195 3.7943-.226 5.2006 1.1803 1.1626 1.1625 1.633 2.7551 1.4112 4.2657-.0518.3532.0391.72.2915.9725l8.9039 8.9039c.7811.7811.7811 2.0474 0 2.8285l-.7071.7071c-.781.781-2.0473.781-2.8284 0l-8.904-8.904c-.2524-.2524-.6193-.3433-.9725-.2914" clip-rule="evenodd"/></svg>
+          <svg class="ico-filled" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3.607 10.1776c1.1626 1.1625 2.7552 1.6329 4.2657 1.4112.3532-.0519.7201.039.9725.2914l8.904 8.904c.781.781 2.0474.781 2.8284 0l.7071-.7071c.7811-.7811.7811-2.0474 0-2.8284l-8.9039-8.904c-.2525-.2524-.3433-.6193-.2915-.9725.2218-1.5106-.2486-3.1031-1.4112-4.2657-1.325-1.325-3.2086-1.7508-4.8927-1.2776-.629.1767-.733.9552-.271 1.4173l2.3657 2.3656c.4881.4882.4881 1.2796 0 1.7678-.4882.4881-1.2796.4881-1.7678 0L3.7467 5.014c-.462-.462-1.2406-.3581-1.4174.271-.4731 1.684-.0472 3.5676 1.2778 4.8926" clip-rule="evenodd"/></svg>
+        </span>
+        <span class="step-titles">
+          <span class="card-h">高级选项</span>
+          <span class="card-p">可选项</span>
+        </span>
+        <span class="chev" aria-hidden="true">
+          <svg class="ico ch-lined" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.1465 4.6465a.5.5 0 0 1 .707 0L8 10.7929l6.1464-6.1464a.5001.5001 0 0 1 .7072.707L8 12.2072 1.1465 5.3536a.5.5 0 0 1 0-.7072"/></svg>
+          <svg class="ico ch-filled" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.9697 4.4697a.75.75 0 0 1 1.0606 0L8 10.4393l5.9697-5.9696a.75.75 0 0 1 1.0606 1.0607L8 12.5606.9697 5.5303a.75.75 0 0 1 0-1.0606"/></svg>
+        </span>
+      </button>
+      <div class="fold" id="advFold">
+        <div class="fold-inner" id="advInner" inert>
+          <div class="fold-body">
+            <div class="adv-grid">
+              <label class="adv-item" id="advOverwrite">
+                <span>
+                  <strong>覆盖已有文件 <code>-y</code></strong>
+                  <small>同名输出直接替换，不再询问</small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="overwriteToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">覆盖已有文件</span>
+                </span>
+              </label>
+              <label class="adv-item" id="advPixFmt">
+                <span>
+                  <strong>统一像素格式 <code>-pix_fmt yuv420p</code></strong>
+                  <small>有损输出 8-bit 4:2:0 以获得更大兼容性 </small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="pixFmtToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">统一像素格式</span>
+                </span>
+              </label>
+              <label class="adv-item" id="advFaststart">
+                <span>
+                  <strong>快速起播 <code>+faststart</code></strong>
+                  <small>把索引移到文件头，适合网页播放</small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="faststartToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">快速起播</span>
+                </span>
+              </label>
+              <label class="adv-item" id="advRemoveSubs">
+                <span>
+                  <strong>移除原字幕轨 <code>-sn</code></strong>
+                  <small>避免输出里夹带多余字幕</small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="removeSubsToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">移除原字幕轨</span>
+                </span>
+              </label>
+              <label class="adv-item" id="advMapFirst">
+                <span>
+                  <strong>只取首条视频与音频 <code>-map</code></strong>
+                  <small>写入 -map 0:v:0 -map 0:a:0?，多轨素材只保留第一条视频和音频</small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="mapFirstToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">只取首条视频与音频</span>
+                </span>
+              </label>
+              <label class="adv-item" id="advStripMeta">
+                <span>
+                  <strong>清除全部元数据 <code>-map_metadata -1</code></strong>
+                  <small>去掉标题、拍摄设备、GPS 等信息</small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="stripMetaToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">清除全部元数据</span>
+                </span>
+              </label>
+              <label class="adv-item" id="advHideBanner">
+                <span>
+                  <strong>精简输出日志 <code>-hide_banner</code></strong>
+                  <small>隐藏版本与编译信息，只保留编码日志</small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="hideBannerToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">精简输出日志</span>
+                </span>
+              </label>
+              <label class="adv-item" id="advMuxQueue">
+                <span>
+                  <strong>加大封装缓冲 <code>-max_muxing_queue_size 1024</code></strong>
+                  <small>长视频或高码率压制报 “Too many packets buffered” 时开启</small>
+                </span>
+                <span class="switch">
+                  <input type="checkbox" id="muxQueueToggle">
+                  <span class="switch-track"></span>
+                  <span class="sr-only">加大封装缓冲</span>
+                </span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <aside class="output-panel" aria-label="生成的命令">
+    <div class="terminal">
+      <div class="term-bar">
+        <div class="term-left">
+          <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term-title">ffmpeg command</span>
+        </div>
+        <button type="button" class="copy-btn" id="copyBtn" aria-label="复制命令">
+          <svg class="ico ico-copy" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 3.5C2 2.6716 2.6716 2 3.5 2h6c.8284 0 1.5.6716 1.5 1.5v6c0 .8284-.6716 1.5-1.5 1.5h-6C2.6716 11 2 10.3284 2 9.5zM3.5 3h6a.5.5 0 0 1 .5.5v6a.5.5 0 0 1-.5.5h-6a.5.5 0 0 1-.5-.5v-6a.5.5 0 0 1 .5-.5" clip-rule="evenodd"/><path d="M5.5 13v-1h1v1a.5.5 0 0 0 .5.5h6a.5.5 0 0 0 .5-.5V7a.5.5 0 0 0-.5-.5h-1v-1h1c.8284 0 1.5.6716 1.5 1.5v6c0 .8284-.6716 1.5-1.5 1.5H7c-.8284 0-1.5-.6716-1.5-1.5"/></svg>
+          <svg class="ico ico-check" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M15.0303 3.4697a.75.75 0 0 1 0 1.0606L6 13.5607.9697 8.5303a.75.75 0 0 1 1.0606-1.0606L6 11.4393l7.9697-7.9696a.75.75 0 0 1 1.0606 0"/></svg>
+          <span id="copyLabel">复制命令</span>
+        </button>
+      </div>
+      <pre class="term-code" id="cmdCode" aria-live="polite"></pre>
+      <div class="term-foot">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="termOs">Windows 终端</span>
+      </div>
+    </div>
+
+    <div class="legend-card">
+      <div class="legend-head">
+        <h3>详解</h3>
+        <span>Flag 功能</span>
+      </div>
+      <ul class="legend" id="legendList"></ul>
+      <div class="note">
+        <svg class="ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m6.684 6.98-.184.552c.172-.034.356-.059.506-.059.276 0 .391.102.391.297 0 .181-.165.617-.342 1.085-.206.544-.428 1.131-.428 1.414 0 .374.241.731 1.172.731.333 0 .655-.051.931-.136l.184-.552c-.172.043-.356.06-.506.06-.276 0-.391-.102-.391-.289 0-.186.167-.628.345-1.1.205-.542.425-1.125.425-1.407 0-.365-.241-.731-1.172-.731-.333 0-.655.051-.931.136M8.695 5c-.506 0-.954.306-.954.714 0 .323.299.612.805.612s.954-.297.954-.705C9.5 5.289 9.19 5 8.695 5"/><path fill-rule="evenodd" d="M15 8c0 3.866-3.134 7-7 7s-7-3.134-7-7 3.134-7 7-7 7 3.134 7 7m-1 0c0 3.3137-2.6863 6-6 6s-6-2.6863-6-6 2.6863-6 6-6 6 2.6863 6 6" clip-rule="evenodd"/></svg>
+        <p id="noteText"></p>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<footer class="page-foot">
+  <span>Exnadio's FFmpeg Command Generater</span>
+  <span><strong>昆山玉碎凤凰叫</strong></span>
+</footer>
+
+<datalist id="fontList">
+  <option value="Microsoft YaHei"></option>
+  <option value="微软雅黑"></option>
+  <option value="PingFang SC"></option>
+  <option value="苹方-简"></option>
+  <option value="Noto Sans CJK SC"></option>
+  <option value="Source Han Sans SC"></option>
+  <option value="SimHei"></option>
+  <option value="SimSun"></option>
+  <option value="Arial"></option>
+  <option value="Segoe UI"></option>
+</datalist>
+
+<script>
+(function(){
+  'use strict';
+
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+
+  /* ---------------- data ---------------- */
+  const OS_DEFAULTS = { win: 'Microsoft YaHei', unix: 'PingFang SC' };
+
+  const COMMON_PRESETS = [
+    { v:'ultrafast', l:'ultrafast · 极快' },
+    { v:'superfast', l:'superfast · 更快' },
+    { v:'veryfast',  l:'veryfast · 快' },
+    { v:'faster',    l:'faster · 较快' },
+    { v:'fast',      l:'fast · 稍快' },
+    { v:'medium',    l:'medium · 均衡（推荐）' },
+    { v:'slow',      l:'slow · 慢' },
+    { v:'slower',    l:'slower · 更慢' },
+    { v:'veryslow',  l:'veryslow · 极慢' }
+  ];
+
+  const NVENC_PRESETS = [
+    { v:'p1', l:'p1 · 最快' },
+    { v:'p2', l:'p2 · 更快' },
+    { v:'p3', l:'p3 · 快' },
+    { v:'p4', l:'p4 · 稍快' },
+    { v:'p5', l:'p5 · 均衡（推荐）' },
+    { v:'p6', l:'p6 · 慢' },
+    { v:'p7', l:'p7 · 最慢' }
+  ];
+
+  const QSV_PRESETS = [
+    { v:'veryfast', l:'veryfast · 极快' },
+    { v:'faster',   l:'faster · 更快' },
+    { v:'fast',     l:'fast · 快' },
+    { v:'medium',   l:'medium · 均衡（推荐）' },
+    { v:'slow',     l:'slow · 慢' },
+    { v:'slower',   l:'slower · 更慢' },
+    { v:'veryslow', l:'veryslow · 极慢' }
+  ];
+
+  const AMF_PRESETS = [
+    { v:'speed',    l:'speed · 速度优先' },
+    { v:'balanced', l:'balanced · 均衡（推荐）' },
+    { v:'quality',  l:'quality · 画质优先' }
+  ];
+
+  /* 编码器总表
+     group:'sw' 软件编码 —— 平铺四张卡片
+     group:'hw' 硬件编码 —— 按 vendor 分厂商页，每页同样按 H.264 / H.265 / AV1 / VP9 四个码率位置排卡片；
+                 厂商不提供的编码器不写进这里，由 HW_MISSING 生成禁用占位卡
+     qFlag / qMin / qMax / qDef 决定质量滑块的标签与范围；extra 是必须紧跟编码器的固定参数 */
+  const ENCODERS = {
+    /* ---------- 软件编码（CPU） ---------- */
+    libx264: {
+      group:'sw', codecKey:'h264', name:'H.264', tagline:'兼容',
+      label:'H.264', codec:'libx264', qLabel:'CRF', qFlag:'-crf', qMin:14, qMax:30, qDef:20,
+      presetFlag:'-preset', presets:COMMON_PRESETS, presetDef:'medium',
+      extra:[]
+    },
+    libx265: {
+      group:'sw', codecKey:'h265', name:'H.265', tagline:'体积更小',
+      label:'H.265', codec:'libx265', qLabel:'CRF', qFlag:'-crf', qMin:16, qMax:32, qDef:23,
+      presetFlag:'-preset', presets:COMMON_PRESETS, presetDef:'medium',
+      extra:[]
+    },
+    libsvtav1: {
+      group:'sw', codecKey:'av1', name:'AV1', tagline:'船新版本',
+      label:'AV1', codec:'libsvtav1', qLabel:'CRF', qFlag:'-crf', qMin:20, qMax:46, qDef:32,
+      presetFlag:'-preset', presetDef:'8',
+      presets:[
+        { v:'2',  l:'2 · 极慢' },
+        { v:'4',  l:'4 · 更慢' },
+        { v:'6',  l:'6 · 慢' },
+        { v:'8',  l:'8 · 均衡（推荐）' },
+        { v:'10', l:'10 · 快' },
+        { v:'12', l:'12 · 更快' }
+      ],
+      extra:[]
+    },
+    'libvpx-vp9': {
+      group:'sw', codecKey:'vp9', name:'VP9', tagline:'网页',
+      label:'VP9', codec:'libvpx-vp9', qLabel:'CRF', qFlag:'-crf', qMin:20, qMax:45, qDef:32,
+      presetFlag:'-cpu-used', presetDef:'2',
+      presets:[
+        { v:'0', l:'0 · 最慢，画质最好' },
+        { v:'1', l:'1 · 慢' },
+        { v:'2', l:'2 · 均衡（推荐）' },
+        { v:'3', l:'3 · 较快' },
+        { v:'4', l:'4 · 快' },
+        { v:'5', l:'5 · 最快' }
+      ],
+      extra:[['-b:v','0'],['-row-mt','1'],['-deadline','good']]
+    },
+
+    /* ---------- NVIDIA NVENC：H.264 / H.265 / AV1 ---------- */
+    h264_nvenc: {
+      group:'hw', vendor:'nvenc', codecKey:'h264', name:'H.264', tagline:'兼容',
+      label:'NVENC · H.264', codec:'h264_nvenc', qLabel:'CQ', qFlag:'-cq', qMin:15, qMax:35, qDef:23,
+      presetFlag:'-preset', presets:NVENC_PRESETS, presetDef:'p5',
+      extra:[['-b:v','0']]
+    },
+    hevc_nvenc: {
+      group:'hw', vendor:'nvenc', codecKey:'h265', name:'H.265', tagline:'体积更小',
+      label:'NVENC · H.265', codec:'hevc_nvenc', qLabel:'CQ', qFlag:'-cq', qMin:17, qMax:37, qDef:25,
+      presetFlag:'-preset', presets:NVENC_PRESETS, presetDef:'p5',
+      extra:[['-b:v','0']]
+    },
+    av1_nvenc: {
+      group:'hw', vendor:'nvenc', codecKey:'av1', name:'AV1', tagline:'RTX 40 系及以上',
+      label:'NVENC · AV1', codec:'av1_nvenc', qLabel:'CQ', qFlag:'-cq', qMin:20, qMax:45, qDef:30,
+      presetFlag:'-preset', presets:NVENC_PRESETS, presetDef:'p5',
+      extra:[['-b:v','0']]
+    },
+
+    /* ---------- Intel QSV：四种都有，VP9 是 low_power 模式，需要较新的核显 ---------- */
+    h264_qsv: {
+      group:'hw', vendor:'qsv', codecKey:'h264', name:'H.264', tagline:'兼容',
+      label:'QSV · H.264', codec:'h264_qsv', qLabel:'ICQ', qFlag:'-global_quality', qMin:15, qMax:35, qDef:23,
+      presetFlag:'-preset', presets:QSV_PRESETS, presetDef:'medium',
+      extra:[]
+    },
+    hevc_qsv: {
+      group:'hw', vendor:'qsv', codecKey:'h265', name:'H.265', tagline:'体积更小',
+      label:'QSV · H.265', codec:'hevc_qsv', qLabel:'ICQ', qFlag:'-global_quality', qMin:17, qMax:37, qDef:25,
+      presetFlag:'-preset', presets:QSV_PRESETS, presetDef:'medium',
+      extra:[]
+    },
+    av1_qsv: {
+      group:'hw', vendor:'qsv', codecKey:'av1', name:'AV1', tagline:'Arc 及以上',
+      label:'QSV · AV1', codec:'av1_qsv', qLabel:'ICQ', qFlag:'-global_quality', qMin:20, qMax:45, qDef:30,
+      presetFlag:'-preset', presets:QSV_PRESETS, presetDef:'medium',
+      extra:[]
+    },
+    vp9_qsv: {
+      group:'hw', vendor:'qsv', codecKey:'vp9', name:'VP9', tagline:'UHD750 及以上',
+      label:'QSV · VP9', codec:'vp9_qsv', qLabel:'ICQ', qFlag:'-global_quality', qMin:20, qMax:45, qDef:30,
+      presetFlag:'-preset', presets:QSV_PRESETS, presetDef:'medium',
+      extra:[]
+    },
+
+    /* ---------- AMD AMF：H.264 / H.265 / AV1，无 VP9 硬件编码 ---------- */
+    h264_amf: {
+      group:'hw', vendor:'amf', codecKey:'h264', name:'H.264', tagline:'兼容',
+      label:'AMF · H.264', codec:'h264_amf', qLabel:'QP', qFlag:null, qMin:18, qMax:32, qDef:22,
+      presetFlag:'-quality', presets:AMF_PRESETS, presetDef:'balanced',
+      extra:[['-rc','cqp'],['-qp_i','{q}'],['-qp_p','{q}']]
+    },
+    hevc_amf: {
+      group:'hw', vendor:'amf', codecKey:'h265', name:'H.265', tagline:'体积更小',
+      label:'AMF · H.265', codec:'hevc_amf', qLabel:'QP', qFlag:null, qMin:20, qMax:34, qDef:24,
+      presetFlag:'-quality', presets:AMF_PRESETS, presetDef:'balanced',
+      extra:[['-rc','cqp'],['-qp_i','{q}'],['-qp_p','{q}']]
+    },
+    av1_amf: {
+      group:'hw', vendor:'amf', codecKey:'av1', name:'AV1', tagline:'RX 7000 系及以上',
+      label:'AMF · AV1', codec:'av1_amf', qLabel:'QP', qFlag:null, qMin:24, qMax:40, qDef:28,
+      presetFlag:'-quality', presets:AMF_PRESETS, presetDef:'balanced',
+      extra:[['-rc','cqp'],['-qp_i','{q}'],['-qp_p','{q}']]
+    }
+  };
+
+  /* 硬件编码的厂商页与说明 */
+  const HW_VENDORS = {
+    nvenc: { label:'NVIDIA NVENC', hint:'# 需 NVIDIA 显卡' },
+    qsv:   { label:'Intel QSV',    hint:'# 需 Intel 显卡 ' },
+    amf:   { label:'AMD AMF',      hint:'# 需 AMD 显卡' }
+  };
+  /* 每个厂商页固定展示的四个编码器位置，与软件编码的四列保持对应 */
+  const HW_CODECS = [
+    { key:'h264', name:'H.264' },
+    { key:'h265', name:'H.265' },
+    { key:'av1',  name:'AV1' },
+    { key:'vp9',  name:'VP9' }
+  ];
+  const HW_MISSING = {
+    'nvenc:vp9': 'NVIDIA NVENC 无 VP9 硬件编码器；请改用软件编码，或切到 Intel QSV',
+    'amf:vp9':   'AMD AMF 无 VP9 硬件编码器；请改用软件编码，或切到 Intel QSV'
+  };
+
+  const COLOR_LIST = [
+    { id:'white',  label:'纯白',   hex:'#FFFFFF', ass:'&H00FFFFFF' },
+    { id:'warm',   label:'暖白',   hex:'#F4E9D4', ass:'&H00D4E9F4' },
+    { id:'yellow', label:'字幕黄', hex:'#FFD75E', ass:'&H005ED7FF' },
+    { id:'mint',   label:'浅青',   hex:'#BFEBDD', ass:'&H00DDEBBF' }
+  ];
+  const COLORS = {};
+  COLOR_LIST.forEach(c => { COLORS[c.id] = c; });
+
+  const FONT_NAMES = {
+    'Microsoft YaHei':'微软雅黑', '微软雅黑':'微软雅黑',
+    'PingFang SC':'苹方', '苹方-简':'苹方',
+    'Noto Sans CJK SC':'思源黑体', 'Source Han Sans SC':'思源黑体',
+    'SimHei':'黑体', 'SimSun':'宋体'
+  };
+
+  const DEFAULTS = {
+    os:'win',
+    video:{ name:'VideoName.mp4', path:'VideoName.mp4', demo:true },
+    sub:{ name:'SubtitleName.srt', path:'SubtitleName.srt', demo:true },
+    encoder:'libx264',
+    hwView:'nvenc',
+    q:20, preset:'medium', audio:'copy',
+    /* 字幕外观默认关闭：不覆盖字幕自带样式，只做烧录 */
+    customStyle:false,
+    font:'Microsoft YaHei', fontTouched:false,
+    fontSize:24, color:'white', outline:2, marginV:24,
+    /* 高级选项默认全部关闭 */
+    overwrite:false, pixFmt:false, faststart:false, removeSubs:false,
+    mapFirst:false, stripMeta:false, hideBanner:false, muxQueue:false,
+    outCustom:null
+  };
+
+  let state = JSON.parse(JSON.stringify(DEFAULTS));
+  let encVals = {};
+  let plainCommand = '';
+  let lastRenderedPlain = '';
+  let copyTimer = null;
+
+  /* ---------------- helpers ---------------- */
+  function cloneDefaults(){ return JSON.parse(JSON.stringify(DEFAULTS)); }
+  function defaultEncVal(id){ const e = ENCODERS[id]; return { q:e.qDef, preset:e.presetDef }; }
+  function initEncVals(){
+    encVals = {};
+    Object.keys(ENCODERS).forEach(id => { encVals[id] = defaultEncVal(id); });
+  }
+  initEncVals();
+
+  function basename(p){
+    const t = String(p || '').trim().replace(/[\\/]+$/, '');
+    const i = Math.max(t.lastIndexOf('/'), t.lastIndexOf('\\'));
+    return i >= 0 ? t.slice(i + 1) : t;
+  }
+  function autoOutput(videoPath, videoName){
+    const src = String(videoPath || videoName || 'input').trim() || 'input';
+    const base = src.replace(/\.[^./\\]+$/, '') || src;
+    return base + '_rip.mp4';
+  }
+  function quoteArg(v){
+    v = String(v);
+    if (v === '') return '""';
+    if (state.os === 'win'){
+      // Windows 文件名不允许双引号，整体加双引号即可安全容纳空格、括号、&、; 等字符
+      return '"' + v + '"';
+    }
+    // macOS / Linux：POSIX 单引号内所有字符都是字面量，内部单引号用 '\'' 拼接
+    return "'" + v.replace(/'/g, "'\\''") + "'";
+  }
+  function quoteFilter(f){
+    // 滤镜串外层用双引号交给 shell；Unix 下双引号内的 \ " $ ` 仍有特殊含义，逐个转义，
+    // 保证 ffmpeg 原样收到滤镜串里的三个反斜杠
+    if (state.os === 'unix') f = f.replace(/[\\"$\x60]/g, '\\$&');
+    return '"' + f + '"';
+  }
+  function filterPath(raw, os){
+    let p = String(raw || '').trim();
+    if (!p) p = 'subtitle.srt';
+    // 字幕路径要过滤镜图、选项两层解析：空白、引号、冒号、逗号、分号、括号等 ASCII 特殊字符
+    // 前各加 3 个反斜杠（两级各消掉一层转义）；中文、字母数字、. _ - / 保持原样
+    p = p.replace(/\\/g, '/');
+    p = p.replace(/[^A-Za-z0-9._/\u0080-\uffff-]/g, function(c){ return '\\\\\\' + c; });
+    return p;
+  }
+  function cleanFont(name, os){
+    const s = String(name || '').replace(/[\r\n]/g, ' ').replace(/[,'"\\:;\[\]]/g, '').trim();
+    return s || OS_DEFAULTS[os || state.os];
+  }
+  function fontDisplay(font){
+    return FONT_NAMES[font] || font;
+  }
+  function isAssFile(name){ return /\.(ass|ssa)$/i.test(String(name || '').trim()); }
+
+  function qualityWord(enc, q){
+    const r = (q - enc.qMin) / Math.max(1, enc.qMax - enc.qMin);
+    if (r < 0.22) return '接近无损';
+    if (r < 0.46) return '画质优先';
+    if (r < 0.72) return '均衡';
+    if (r < 0.92) return '体积优先';
+    return '极限压缩';
+  }
+  function setProgress(el){
+    const min = +el.min, max = +el.max, v = +el.value;
+    const p = max > min ? ((v - min) / (max - min)) * 100 : 0;
+    el.style.setProperty('--p', p.toFixed(1) + '%');
+  }
+
+  /* ---------------- DOM refs ---------------- */
+  const videoSlot = $('#videoSlot'), subSlot = $('#subSlot');
+  const videoFile = $('#videoFile'), subFile = $('#subFile');
+  const videoPick = $('#videoPick'), subPick = $('#subPick');
+  const videoPathInput = $('#videoPath'), subPathInput = $('#subPath');
+  const outInput = $('#outInput');
+
+  const qCode = $('#qCode'), qValue = $('#qValue'), qWord = $('#qWord');
+  const qSlider = $('#qSlider'), presetSelect = $('#presetSelect'), audioSelect = $('#audioSelect');
+  const swGrid = $('#swGrid'), hwPanels = $$('.hw-panel'), hwVendorBtns = $$('.hw-vendor'), hwHint = $('#hwHint');
+
+  const assetToggle = $('#assetToggle'), assetFold = $('#assetFold'), assetInner = $('#assetInner');
+  const encToggle = $('#encToggle'), encFold = $('#encFold'), encInner = $('#encInner');
+  const styleToggle = $('#styleToggle'), styleFold = $('#styleFold'), styleInner = $('#styleInner');
+  const customStyleToggle = $('#customStyleToggle');
+  const styleBody = $('#styleBody'), styleSummary = $('#styleSummary'), styleTip = $('#styleTip');
+  const previewLine = $('#previewLine'), previewTag = $('#previewTag');
+  const fontInput = $('#fontInput');
+  const fontSizeSlider = $('#fontSizeSlider'), fontSizeOut = $('#fontSizeOut');
+  const outlineSlider = $('#outlineSlider'), outlineOut = $('#outlineOut');
+  const marginSlider = $('#marginSlider'), marginOut = $('#marginOut');
+  const swatches = $('#swatches');
+
+  const advToggle = $('#advToggle'), advFold = $('#advFold'), advInner = $('#advInner');
+  const overwriteToggle = $('#overwriteToggle'), faststartToggle = $('#faststartToggle'), removeSubsToggle = $('#removeSubsToggle');
+  const pixFmtToggle = $('#pixFmtToggle');
+  const mapFirstToggle = $('#mapFirstToggle'), stripMetaToggle = $('#stripMetaToggle');
+  const hideBannerToggle = $('#hideBannerToggle'), muxQueueToggle = $('#muxQueueToggle');
+  const advFaststart = $('#advFaststart');
+
+  const cmdCode = $('#cmdCode'), legendList = $('#legendList'), noteText = $('#noteText'), termOs = $('#termOs');
+  const copyBtn = $('#copyBtn'), copyLabel = $('#copyLabel');
+
+  /* ---------------- build ---------------- */
+  function encoderCard(enc, value, disabled){
+    const label = document.createElement('label');
+    label.className = 'enc-card' + (disabled ? ' is-unsupported' : '');
+    const input = document.createElement('input');
+    input.type = 'radio'; input.name = 'encoder'; input.value = value;
+    if (disabled) input.disabled = true;
+
+    const inner = document.createElement('span');
+    inner.className = 'enc-inner';
+    const top = document.createElement('span');
+    top.className = 'enc-top';
+    const name = document.createElement('span');
+    name.className = 'enc-name'; name.textContent = enc.name;
+    const radio = document.createElement('span');
+    radio.className = 'enc-radio';
+    top.appendChild(name); top.appendChild(radio);
+    const code = document.createElement('span');
+    code.className = 'enc-code'; code.textContent = disabled ? '不支持' : enc.codec;
+    const tag = document.createElement('span');
+    tag.className = 'enc-tagline'; tag.textContent = disabled ? '不支持' : enc.tagline;
+
+    inner.appendChild(top); inner.appendChild(code); inner.appendChild(tag);
+    label.appendChild(input); label.appendChild(inner);
+    return label;
+  }
+
+  function buildEncoderCards(){
+    /* 软件编码：四张卡片直接平铺 */
+    const swFrag = document.createDocumentFragment();
+    Object.keys(ENCODERS).forEach(function(id){
+      const enc = ENCODERS[id];
+      if (enc.group === 'sw') swFrag.appendChild(encoderCard(enc, id, false));
+    });
+    swGrid.appendChild(swFrag);
+
+    /* 硬件编码：每个厂商页都按 H.264 / H.265 / AV1 / VP9 四个位置排；
+       厂商没有的（NVENC / AMF 的 VP9）生成禁用占位卡，说明原因 */
+    hwPanels.forEach(function(panel){
+      const vendor = panel.dataset.vendor;
+      const frag = document.createDocumentFragment();
+      HW_CODECS.forEach(function(c){
+        let hitId = null;
+        Object.keys(ENCODERS).forEach(function(id){
+          const e = ENCODERS[id];
+          if (e.group === 'hw' && e.vendor === vendor && e.codecKey === c.key) hitId = id;
+        });
+        if (hitId){
+          frag.appendChild(encoderCard(ENCODERS[hitId], hitId, false));
+        } else {
+          const missing = encoderCard({ name:c.name, codec:'', tagline:'' }, c.key + '_' + vendor, true);
+          missing.title = HW_MISSING[vendor + ':' + c.key] || '该厂商未提供对应的硬件编码器';
+          frag.appendChild(missing);
+        }
+      });
+      panel.appendChild(frag);
+    });
+  }
+
+  function encoderTokens(enc){
+    const list = [];
+    list.push({ type:'flag', v:'-c:v' }, { type:'val', v:enc.codec });
+    if (enc.presetFlag) list.push({ type:'flag', v:enc.presetFlag }, { type:'val', v:String(state.preset) });
+    if (enc.qFlag) list.push({ type:'flag', v:enc.qFlag }, { type:'val', v:String(state.q) });
+    (enc.extra || []).forEach(function(pair){
+      list.push({ type:'flag', v:pair[0] });
+      list.push({ type:'val', v:pair[1] === '{q}' ? String(state.q) : pair[1] });
+    });
+    return list;
+  }
+
+  function buildFilter(subRaw){
+    const fp = filterPath(subRaw, state.os);
+    let f = 'subtitles=' + fp;
+    if (state.customStyle){
+      const col = COLORS[state.color] || COLORS.white;
+      const parts = [
+        'FontName=' + cleanFont(state.font, state.os),
+        'FontSize=' + state.fontSize,
+        'PrimaryColour=' + col.ass,
+        'Outline=' + state.outline,
+        'Shadow=0',
+        'MarginV=' + state.marginV
+      ];
+      f += ":force_style='" + parts.join(',') + "'";
+    }
+    return f;
+  }
+
+  function buildAll(){
+    const enc = ENCODERS[state.encoder];
+    const videoPath = String(state.video.path || '').trim() || state.video.name || 'VideoName.mp4';
+    const subRaw = String(state.sub.path || '').trim() || state.sub.name || 'SubtitleName.srt';
+    const customOut = state.outCustom && state.outCustom.trim() ? state.outCustom.trim() : '';
+    const outPath = customOut || autoOutput(videoPath, state.video.name);
+    const filter = buildFilter(subRaw);
+    const tokens = [];
+    const add = (type, v) => { tokens.push({ type: type, v: v }); };
+
+    /* 输入前的全局开关与流映射 */
+    const pre = [];
+    add('cmd', 'ffmpeg');
+    if (state.hideBanner){ add('flag', '-hide_banner'); pre.push('-hide_banner'); }
+    if (state.overwrite){ add('flag', '-y'); pre.push('-y'); }
+    if (state.mapFirst){
+      add('flag', '-map'); add('val', '0:v:0');
+      add('flag', '-map'); add('val', '0:a:0?');
+      pre.push('-map 0:v:0 -map 0:a:0?');
+    }
+    add('flag', '-i'); add('path', quoteArg(videoPath));
+    add('flag', '-vf'); add('filter', quoteFilter(filter));
+    encoderTokens(enc).forEach(t => add(t.type, t.v));
+    if (state.pixFmt){ add('flag', '-pix_fmt'); add('val', 'yuv420p'); }
+
+    let audioCode, audioDesc;
+    if (state.audio === 'copy'){
+      add('flag', '-c:a'); add('val', 'copy');
+      audioCode = '-c:a copy'; audioDesc = '音频直接保留';
+    } else {
+      add('flag', '-c:a'); add('val', 'aac'); add('flag', '-b:a'); add('val', '192k');
+      audioCode = '-c:a aac -b:a 192k'; audioDesc = '音频转 AAC';
+    }
+
+    /* 元数据、字幕流与封装 */
+    const extras = [];
+    if (state.stripMeta){ add('flag', '-map_metadata'); add('val', '-1'); extras.push('-map_metadata -1'); }
+    if (state.removeSubs){ add('flag', '-sn'); extras.push('-sn'); }
+    const fsApplicable = /\.(mp4|m4v|mov)$/i.test(outPath);
+    const faststartApplied = state.faststart && fsApplicable;
+    if (faststartApplied){ add('flag', '-movflags'); add('val', '+faststart'); extras.push('-movflags +faststart'); }
+    if (state.muxQueue){ add('flag', '-max_muxing_queue_size'); add('val', '1024'); extras.push('-max_muxing_queue_size 1024'); }
+    add('out', quoteArg(outPath));
+
+    return {
+      tokens: tokens,
+      plain: tokens.map(t => t.v).join(' '),
+      enc: enc,
+      videoPath: videoPath,
+      subRaw: subRaw,
+      outPath: outPath,
+      filter: filter,
+      audioCode: audioCode,
+      audioDesc: audioDesc,
+      preCode: pre.join(' '),
+      extrasCode: extras.join(' · '),
+      faststartApplied: faststartApplied,
+      fsApplicable: fsApplicable,
+      pixFmtApplied: state.pixFmt
+    };
+  }
+
+  /* ---------------- render ---------------- */
+  function renderSlot(kind){
+    const slot = kind === 'video' ? videoSlot : subSlot;
+    const st = state[kind];
+    const pathInput = kind === 'video' ? videoPathInput : subPathInput;
+    const displayName = basename(st.path) || st.name || (kind === 'video' ? 'VideoName.mp4' : 'SubtitleName.srt');
+    const nameEl = slot.querySelector('.file-name');
+    if (nameEl.textContent !== displayName) nameEl.textContent = displayName;
+    const badge = slot.querySelector('.slot-badge');
+    const badgeText = st.demo ? '示例素材' : '已选择';
+    if (badge.textContent !== badgeText) badge.textContent = badgeText;
+    badge.classList.toggle('ready', !st.demo);
+    slot.classList.toggle('is-ready', !st.demo);
+    if (document.activeElement !== pathInput){
+      if (pathInput.value !== st.path) pathInput.value = st.path;
+    }
+  }
+
+  function renderStyleFields(){
+    const col = COLORS[state.color] || COLORS.white;
+    const fam = cleanFont(state.font, state.os);
+    const fontLabel = fontDisplay(fam);
+    const subRaw = String(state.sub.path || '').trim() || state.sub.name || '';
+    const ass = isAssFile(subRaw);
+
+    styleTip.hidden = !ass;
+    customStyleToggle.checked = state.customStyle;
+
+    if (document.activeElement !== fontInput){
+      if (fontInput.value !== state.font) fontInput.value = state.font;
+    }
+
+    fontSizeSlider.value = state.fontSize; setProgress(fontSizeSlider); fontSizeOut.textContent = state.fontSize;
+    outlineSlider.value = state.outline; setProgress(outlineSlider); outlineOut.textContent = state.outline;
+    marginSlider.value = state.marginV; setProgress(marginSlider); marginOut.textContent = state.marginV;
+
+    $$('.swatch', swatches).forEach(s => s.setAttribute('aria-pressed', String(s.dataset.color === state.color)));
+
+    styleBody.classList.toggle('off', !state.customStyle);
+    previewTag.textContent = state.customStyle ? 'STYLE PREVIEW' : 'ORIGINAL STYLE';
+
+    previewLine.style.fontFamily = '"' + fam + '", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif';
+    previewLine.style.color = col.hex;
+    previewLine.style.fontSize = (state.fontSize * 0.82 / 16).toFixed(3) + 'rem';
+    previewLine.style.setProperty('-webkit-text-stroke-width', (state.outline * 0.55 / 16).toFixed(3) + 'rem');
+    previewLine.style.setProperty('-webkit-text-stroke-color', '#05070D');
+    previewLine.style.bottom = ((6 + state.marginV * 0.42) / 16).toFixed(3) + 'rem';
+
+    let summary;
+    if (!state.customStyle){
+      summary = ass ? '使用 ASS 自带样式' : '使用原始样式';
+    } else {
+      summary = fontLabel + ' · ' + state.fontSize + ' 号 · ' + col.label + ' · 描边 ' + state.outline;
+    }
+    if (styleSummary.textContent !== summary) styleSummary.textContent = summary;
+  }
+
+  function renderCommand(meta){
+    const frag = document.createDocumentFragment();
+    const toks = meta.tokens;
+    const makeSpan = function(t){
+      const span = document.createElement('span');
+      span.className = 't-' + t.type;
+      if (t.type === 'filter'){
+        // 在逗号、冒号后给浏览器更自然的折行点
+        const pieces = t.v.match(/[^,:]*[,:]|[^,:]+$/g) || [t.v];
+        pieces.forEach(function(piece, idx){
+          if (idx) span.appendChild(document.createElement('wbr'));
+          span.appendChild(document.createTextNode(piece));
+        });
+      } else {
+        span.textContent = t.v;
+      }
+      return span;
+    };
+    // 把「选项 + 短值」绑成不可拆分组，避免 "-movflags" 这类词被折行拆开
+    let i = 0, first = true;
+    while (i < toks.length){
+      const t = toks[i];
+      const next = toks[i + 1];
+      const paired = t.type === 'flag' && next && next.type !== 'flag' && next.type !== 'filter' && next.v.length <= 24;
+      if (!first) frag.appendChild(document.createTextNode(' '));
+      first = false;
+      if (paired){
+        const group = document.createElement('span');
+        group.className = 'tok-group';
+        group.appendChild(makeSpan(t));
+        group.appendChild(document.createTextNode(' '));
+        group.appendChild(makeSpan(next));
+        frag.appendChild(group);
+        i += 2;
+      } else {
+        frag.appendChild(makeSpan(t));
+        i += 1;
+      }
+    }
+    cmdCode.replaceChildren(frag);
+
+    plainCommand = meta.plain;
+    if (plainCommand !== lastRenderedPlain){
+      lastRenderedPlain = plainCommand;
+      resetCopyButton();
+    }
+  }
+
+  function renderLegend(meta){
+    const enc = meta.enc;
+    const items = [];
+    if (meta.preCode) items.push({ dot:'var(--c-misc)', code:meta.preCode, title:meta.preCode, desc:'全局开关与流映射' });
+    items.push({ dot:'var(--c-input)', code:'-i ' + quoteArg(meta.videoPath), desc:'载入生肉视频' });
+    items.push({ dot:'var(--c-sub)', code:'-vf ' + meta.filter, title:'-vf ' + meta.filter, desc:'烧录硬字幕' });
+    items.push({ dot:'var(--c-codec)', code:'-c:v ' + enc.codec, desc:enc.label + ' 编码' });
+    const qCodeText = enc.qFlag ? (enc.qFlag + ' ' + state.q) : ('-qp ' + state.q);
+    items.push({ dot:'var(--c-quality)', code:enc.presetFlag + ' ' + state.preset + ' · ' + qCodeText, desc:'速度与质量' });
+    if (meta.pixFmtApplied) items.push({ dot:'var(--c-quality)', code:'-pix_fmt yuv420p', desc:'统一像素格式（8-bit 4:2:0）' });
+    items.push({ dot:'var(--c-audio)', code:meta.audioCode, desc:meta.audioDesc });
+    if (meta.extrasCode) items.push({ dot:'var(--c-misc)', code:meta.extrasCode, title:meta.extrasCode, desc:'元数据、字幕流与封装' });
+    items.push({ dot:'var(--c-out)', code:quoteArg(meta.outPath), title:quoteArg(meta.outPath), desc:'输出文件' });
+
+    const frag = document.createDocumentFragment();
+    items.forEach(function(it){
+      const li = document.createElement('li');
+      const dot = document.createElement('i');
+      dot.className = 'lg-dot';
+      dot.style.setProperty('--dot', it.dot);
+      const code = document.createElement('code');
+      code.textContent = it.code;
+      if (it.title) code.title = it.title;
+      const desc = document.createElement('span');
+      desc.className = 'lg-desc';
+      desc.textContent = it.desc;
+      li.appendChild(dot); li.appendChild(code); li.appendChild(desc);
+      frag.appendChild(li);
+    });
+    legendList.replaceChildren(frag);
+  }
+
+  function renderOs(){
+    $$('.os-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.os === state.os)));
+    termOs.textContent = state.os === 'win' ? 'Windows 终端' : 'macOS / Linux 终端';
+    noteText.innerHTML = state.os === 'win'
+      ? '将命令粘贴到 <b>CMD</b> 或 <b>PowerShell</b> 运行。'
+      : '将命令粘贴到 <b>Terminal</b> 运行。';
+  }
+
+  function render(){
+    renderSlot('video');
+    renderSlot('sub');
+
+    const enc = ENCODERS[state.encoder];
+    const meta = buildAll();
+
+    if (document.activeElement !== outInput){
+      const shownOut = state.outCustom && state.outCustom.trim() ? state.outCustom : autoOutput(meta.videoPath, state.video.name);
+      if (outInput.value !== shownOut) outInput.value = shownOut;
+    }
+
+    $$('input[name="encoder"]').forEach(r => { r.checked = (r.value === state.encoder); });
+
+    /* 硬件编码：只显示当前浏览的厂商页；若选中的编码器属于别的厂商，在对应标签上留标记点 */
+    const selectedHwVendor = enc.group === 'hw' ? enc.vendor : '';
+    hwPanels.forEach(function(p){ p.hidden = (p.dataset.vendor !== state.hwView); });
+    hwVendorBtns.forEach(function(b){
+      const v = b.dataset.vendor;
+      b.setAttribute('aria-pressed', String(v === state.hwView));
+      b.classList.toggle('has-selection', v === selectedHwVendor && v !== state.hwView);
+      b.title = v === selectedHwVendor ? '当前选中的编码器在这个厂商下' : '';
+    });
+    if (HW_VENDORS[state.hwView]) hwHint.textContent = HW_VENDORS[state.hwView].hint;
+
+    qSlider.min = enc.qMin;
+    qSlider.max = enc.qMax;
+    qSlider.step = 1;
+    if (qSlider.value !== String(state.q)) qSlider.value = state.q;
+    setProgress(qSlider);
+    qCode.textContent = enc.qLabel;
+    qValue.textContent = state.q;
+    qWord.textContent = qualityWord(enc, state.q);
+    if (presetSelect.value !== state.preset) presetSelect.value = state.preset;
+    audioSelect.value = state.audio;
+
+    overwriteToggle.checked = state.overwrite;
+    pixFmtToggle.checked = state.pixFmt;
+    removeSubsToggle.checked = state.removeSubs;
+    mapFirstToggle.checked = state.mapFirst;
+    stripMetaToggle.checked = state.stripMeta;
+    hideBannerToggle.checked = state.hideBanner;
+    muxQueueToggle.checked = state.muxQueue;
+    faststartToggle.disabled = !meta.fsApplicable;
+    faststartToggle.checked = state.faststart && meta.fsApplicable;
+    advFaststart.classList.toggle('is-disabled', !meta.fsApplicable);
+    advFaststart.title = meta.fsApplicable ? '' : '当前输出不是 MP4 / MOV，+faststart 不生效';
+
+    renderStyleFields();
+    renderOs();
+    renderCommand(meta);
+    renderLegend(meta);
+  }
+
+  /* ---------------- encoder / preset ---------------- */
+  function populatePresets(){
+    const enc = ENCODERS[state.encoder];
+    if (!enc.presets.some(p => p.v === state.preset)) state.preset = enc.presetDef;
+    const frag = document.createDocumentFragment();
+    enc.presets.forEach(function(p){
+      const o = document.createElement('option');
+      o.value = p.v; o.textContent = p.l;
+      frag.appendChild(o);
+    });
+    presetSelect.replaceChildren(frag);
+    presetSelect.value = state.preset;
+  }
+
+  function selectEncoder(id){
+    if (!ENCODERS[id] || id === state.encoder) return;
+    encVals[state.encoder] = { q: state.q, preset: state.preset };
+    state.encoder = id;
+    if (!encVals[id]) encVals[id] = defaultEncVal(id);
+    state.q = encVals[id].q;
+    state.preset = encVals[id].preset;
+    if (ENCODERS[id].group === 'hw') state.hwView = ENCODERS[id].vendor;
+    populatePresets();
+    render();
+  }
+
+  /* ---------------- files ---------------- */
+  function acceptFile(kind, file){
+    if (!file) return;
+    const subRe = /\.(srt|ass|ssa|vtt)$/i;
+    let k = kind;
+    if (k === 'video' && subRe.test(file.name)) k = 'sub';
+    else if (k === 'sub' && !subRe.test(file.name)) k = 'video';
+    state[k].name = file.name;
+    state[k].path = file.name;
+    state[k].demo = false;
+    render();
+  }
+
+  function bindSlot(kind, slot, pickBtn, fileInput){
+    pickBtn.addEventListener('click', function(){ fileInput.click(); });
+    fileInput.addEventListener('change', function(){
+      const f = fileInput.files && fileInput.files[0];
+      acceptFile(kind, f);
+      fileInput.value = '';
+    });
+    let dragDepth = 0;
+    slot.addEventListener('dragenter', function(e){ e.preventDefault(); dragDepth++; slot.classList.add('dragover'); });
+    slot.addEventListener('dragover', function(e){ e.preventDefault(); if (e.dataTransfer) e.dataTransfer.dropEffect = 'copy'; });
+    slot.addEventListener('dragleave', function(){ dragDepth = Math.max(0, dragDepth - 1); if (dragDepth === 0) slot.classList.remove('dragover'); });
+    slot.addEventListener('drop', function(e){
+      e.preventDefault(); dragDepth = 0; slot.classList.remove('dragover');
+      const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      acceptFile(kind, f);
+    });
+  }
+
+  function bindPathInput(kind, input){
+    input.addEventListener('input', function(){
+      state[kind].path = input.value;
+      const typed = input.value.trim();
+      if (state[kind].demo && typed && typed !== state[kind].name) state[kind].demo = false;
+      render();
+    });
+    input.addEventListener('blur', function(){
+      const fallback = state[kind].name || (kind === 'video' ? 'VideoName.mp4' : 'SubtitleName.srt');
+      state[kind].path = input.value.trim() || fallback;
+      input.value = state[kind].path;
+      render();
+    });
+  }
+
+  /* ---------------- folds ---------------- */
+  function setupFold(btn, fold, inner, initial){
+    function set(open){
+      fold.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      if (open) inner.removeAttribute('inert'); else inner.setAttribute('inert', '');
+    }
+    set(initial === true);
+    btn.addEventListener('click', function(){ set(!fold.classList.contains('open')); });
+    return { set: set };
+  }
+
+  /* ---------------- copy ---------------- */
+  function resetCopyButton(){
+    if (copyTimer){ clearTimeout(copyTimer); copyTimer = null; }
+    copyBtn.classList.remove('copied');
+    copyLabel.textContent = '复制命令';
+  }
+  function showCopied(){
+    copyBtn.classList.add('copied');
+    copyLabel.textContent = '已复制';
+    if (copyTimer) clearTimeout(copyTimer);
+    copyTimer = setTimeout(resetCopyButton, 1800);
+  }
+  function fallbackCopy(text){
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+  function copyCommand(){
+    if (!plainCommand) return;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(plainCommand).then(showCopied, function(){
+        if (fallbackCopy(plainCommand)) showCopied();
+      });
+    } else if (fallbackCopy(plainCommand)){
+      showCopied();
+    }
+  }
+
+  /* ---------------- events ---------------- */
+  buildEncoderCards();
+
+  bindSlot('video', videoSlot, videoPick, videoFile);
+  bindSlot('sub', subSlot, subPick, subFile);
+  bindPathInput('video', videoPathInput);
+  bindPathInput('sub', subPathInput);
+
+  outInput.addEventListener('input', function(){
+    state.outCustom = outInput.value.trim() ? outInput.value : null;
+    render();
+  });
+  outInput.addEventListener('blur', function(){
+    state.outCustom = outInput.value.trim() ? outInput.value.trim() : null;
+    render();
+  });
+
+  $$('input[name="encoder"]').forEach(function(r){
+    r.addEventListener('change', function(){ if (r.checked) selectEncoder(r.value); });
+  });
+  hwVendorBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      if (b.dataset.vendor === state.hwView) return;
+      state.hwView = b.dataset.vendor;
+      render();
+    });
+  });
+
+  qSlider.addEventListener('input', function(){
+    state.q = +qSlider.value;
+    encVals[state.encoder] = { q: state.q, preset: state.preset };
+    render();
+  });
+  presetSelect.addEventListener('change', function(){
+    state.preset = presetSelect.value;
+    encVals[state.encoder] = { q: state.q, preset: state.preset };
+    render();
+  });
+  audioSelect.addEventListener('change', function(){
+    state.audio = audioSelect.value;
+    render();
+  });
+
+  customStyleToggle.addEventListener('change', function(){
+    state.customStyle = customStyleToggle.checked;
+    render();
+  });
+
+  fontInput.addEventListener('input', function(){
+    state.font = fontInput.value;
+    state.fontTouched = true;
+    render();
+  });
+  fontInput.addEventListener('blur', function(){
+    const cleaned = cleanFont(state.font, state.os);
+    state.font = cleaned;
+    state.fontTouched = true;
+    fontInput.value = cleaned;
+    render();
+  });
+  fontInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); fontInput.blur(); }
+  });
+
+  fontSizeSlider.addEventListener('input', function(){ state.fontSize = +fontSizeSlider.value; render(); });
+  outlineSlider.addEventListener('input', function(){ state.outline = +outlineSlider.value; render(); });
+  marginSlider.addEventListener('input', function(){ state.marginV = +marginSlider.value; render(); });
+
+  overwriteToggle.addEventListener('change', function(){ state.overwrite = overwriteToggle.checked; render(); });
+  pixFmtToggle.addEventListener('change', function(){ state.pixFmt = pixFmtToggle.checked; render(); });
+  faststartToggle.addEventListener('change', function(){ state.faststart = faststartToggle.checked; render(); });
+  removeSubsToggle.addEventListener('change', function(){ state.removeSubs = removeSubsToggle.checked; render(); });
+  mapFirstToggle.addEventListener('change', function(){ state.mapFirst = mapFirstToggle.checked; render(); });
+  stripMetaToggle.addEventListener('change', function(){ state.stripMeta = stripMetaToggle.checked; render(); });
+  hideBannerToggle.addEventListener('change', function(){ state.hideBanner = hideBannerToggle.checked; render(); });
+  muxQueueToggle.addEventListener('change', function(){ state.muxQueue = muxQueueToggle.checked; render(); });
+
+  $$('.os-switch button').forEach(function(b){
+    b.addEventListener('click', function(){
+      const os = b.dataset.os;
+      if (os === state.os) return;
+      state.os = os;
+      if (!state.fontTouched) state.font = OS_DEFAULTS[os];
+      render();
+    });
+  });
+
+  $('#resetBtn').addEventListener('click', function(){
+    const os = state.os;
+    state = cloneDefaults();
+    state.os = os;
+    state.font = OS_DEFAULTS[os];
+    initEncVals();
+    state.q = encVals[state.encoder].q;
+    state.preset = encVals[state.encoder].preset;
+    populatePresets();
+    foldsAsset.set(true);
+    foldsEnc.set(true);
+    foldsStyle.set(false);
+    foldsAdv.set(false);
+    render();
+  });
+
+  copyBtn.addEventListener('click', copyCommand);
+
+  window.addEventListener('dragover', function(e){ e.preventDefault(); });
+  window.addEventListener('drop', function(e){ e.preventDefault(); });
+
+  /* ---------------- swatches ---------------- */
+  COLOR_LIST.forEach(function(c){
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'swatch';
+    b.dataset.color = c.id;
+    b.style.setProperty('--sw', c.hex);
+    b.title = c.label;
+    b.setAttribute('aria-label', c.label + '（' + c.hex + '）');
+    b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M15.0303 3.4697a.75.75 0 0 1 0 1.0606L6 13.5607.9697 8.5303a.75.75 0 0 1 1.0606-1.0606L6 11.4393l7.9697-7.9696a.75.75 0 0 1 1.0606 0"/></svg>';
+    b.addEventListener('click', function(){ state.color = c.id; render(); });
+    swatches.appendChild(b);
+  });
+
+  /* ---------------- boot ---------------- */
+  const foldsAsset = setupFold(assetToggle, assetFold, assetInner, true);
+  const foldsEnc = setupFold(encToggle, encFold, encInner, true);
+  const foldsStyle = setupFold(styleToggle, styleFold, styleInner);
+  const foldsAdv = setupFold(advToggle, advFold, advInner);
+
+  populatePresets();
+  render();
+})();
+</script>
+</body>
+</html>
